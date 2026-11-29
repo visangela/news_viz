@@ -8107,6 +8107,326 @@
           "source": "IT之家"
         }
       ]
+    },
+    "2026-11-30": {
+      "chip": [
+        {
+          "title": "三星电机首次拒绝大客户MLCC压价",
+          "tag": "被动元件",
+          "url": "https://www.ithome.com/1/034/240.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "iQOO新机跑分曝光，搭载骁龙8 Gen5",
+          "tag": "手机芯片",
+          "url": "https://www.ithome.com/1/034/229.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "福瑞泰克800万像素摄像头模组量产",
+          "tag": "车载感知",
+          "url": "https://www.ithome.com/1/034/220.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "海贝R6 III终极版播放器12月登场",
+          "tag": "音频芯片",
+          "url": "https://www.ithome.com/1/034/219.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "技嘉GPU灯效被证实拖累游戏性能",
+          "tag": "显卡软件",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "SK拟将K-AI联盟扩至100家企业",
+          "tag": "AI生态",
+          "url": "https://www.ithome.com/1/034/218.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星欲以2nm抢夺谷歌亚马逊芯片订单",
+          "tag": "先进制程",
+          "url": "https://www.ithome.com/1/034/195.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "吉利星越L PLUS将于12月6日上市",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/034/194.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "大众安徽明年1月推四驱高性能版",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/034/178.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "广汽埃安Ray 7开启首批交付",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/034/174.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "星途EX6首秀搭载5nm高通8295P芯片",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/034/169.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "海盗船RTX 5090整机降价2400美元送显示器",
+          "tag": "整机促销",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/top-spec-corsair-rtx-5090-gaming-desktop-drops-by-usd2-400-and-includes-free-msi-monitor-get-the-ultimate-gaming-pc-with-ryzen-9-9950x3d-64gb-ddr5-and-4tb-of-storage-for-less",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "戴尔XPS 13降至499.99美元存储翻倍至512GB",
+          "tag": "笔电促销",
+          "url": "https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "惠普Omen 35L整机直降3000美元",
+          "tag": "整机促销",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "玩家恶搞奥尔特曼做游戏偷内存",
+          "tag": "内存短缺",
+          "url": "https://www.ithome.com/1/034/243.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星电机首次拒绝巨头压价MLCC供应收紧",
+          "tag": "被动元件",
+          "url": "https://www.ithome.com/1/034/240.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "HMD Rise发布配4GB内存64GB存储",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/034/228.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "海贝R6 III终极版播放器12月发布",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/034/219.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "NixOS 26.11发布支持直接执行存储操作",
+          "tag": "开源系统",
+          "url": "https://www.ithome.com/1/034/197.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英国拟向流媒体用户征收BBC牌照费",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/034/171.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "影之刃零更新降低显存与内存占用",
+          "tag": "游戏优化",
+          "url": "https://www.ithome.com/1/034/170.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Lexar 4TB Gen5 SSD 网络星期一降价350美元",
+          "tag": "消费级SSD",
+          "url": "https://www.tomshardware.com/pc-components/ssds/lexars-fast-4tb-gen-5-ssd-is-now-35-percent-off-this-cyber-monday-usd350-discount-makes-this-high-performance-drive-just-16-cents-per-gb",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "VAIO更新S13与Pro PG笔记本，搭载Wildcat Lake平台",
+          "tag": "终端存储配置",
+          "url": "https://www.ithome.com/1/034/162.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Claude可识别匿名审稿人身份引学界担忧",
+          "tag": "隐私风险",
+          "url": "https://www.qbitai.com/2026/11/513627.html",
+          "source": "量子位"
+        },
+        {
+          "title": "A社否认投毒AI研究称Claude会犯错",
+          "tag": "平台治理",
+          "url": "https://www.qbitai.com/2026/11/513611.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Supalock开源Supabase安全扫描与Agent技能",
+          "tag": "开源安全",
+          "url": "https://github.com/hermes-lekkas/supalock",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "论文探讨Agent存在体的Agent化使用",
+          "tag": "多Agent",
+          "url": "https://arxiv.org/abs/2605.10754",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "数据显示仅五百分之一访客为AI Agent",
+          "tag": "流量监测",
+          "url": "https://www.quantable.com/analytics/how-much-agentic-traffic/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "LibreDB推出浏览器内本地模型Agent数据库IDE",
+          "tag": "本地Agent",
+          "url": "https://github.com/libredb/libredb-studio",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Scout推25美元WiFi摄像头接入Agent看家",
+          "tag": "硬件入口",
+          "url": "https://usenym.com/scout",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "32K本地Agent长记忆方案Mnemonic Proxy实测",
+          "tag": "记忆增强",
+          "url": "https://sotaaz.com/post/mnemonic-proxy-en",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Jim Nielsen发文追问你是否用过自家Agent",
+          "tag": "产品反思",
+          "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "PolicyGate开源Agent决策离线可验证工具",
+          "tag": "可验证性",
+          "url": "https://github.com/policygate-ai/evidence-verifier",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "微软开源编码Agent Token经济学标准CATES",
+          "tag": "成本标准",
+          "url": "https://github.com/microsoft/cates",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Pool CLI让相机胶卷在端侧接入Agent",
+          "tag": "端侧隐私",
+          "url": "https://github.com/ram-company/pool-cli",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "FDE 开源多智能体编排工具包，解决会话协调与令牌限额痛点",
+          "tag": "多智能体编排",
+          "url": "https://github.com/robertodf99/fde-toolkit",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Omfp 项目尝试把 Emacs 哲学引入智能体编排器时代",
+          "tag": "开源",
+          "url": "https://github.com/aciceri/omfp",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "2026网络星期一显卡促销汇总",
+          "tag": "GPU促销",
+          "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "黄仁勋本周将赴国会作证",
+          "tag": "政策监管",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "source": "The Verge"
+        },
+        {
+          "title": "海盗船RTX 5090整机直降2400美元",
+          "tag": "整机促销",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/top-spec-corsair-rtx-5090-gaming-desktop-drops-by-usd2-400-and-includes-free-msi-monitor-get-the-ultimate-gaming-pc-with-ryzen-9-9950x3d-64gb-ddr5-and-4tb-of-storage-for-less",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "惠普Omen RTX 5080整机降价3000美元",
+          "tag": "整机促销",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英特尔i9-14900K跌至历史最低价",
+          "tag": "CPU价格",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "网络星期一游戏本促销：GPU性价比优先",
+          "tag": "笔记本",
+          "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+          "source": "The Verge"
+        },
+        {
+          "title": "RTX 5070预装整机24%折扣",
+          "tag": "整机促销",
+          "url": "https://www.tomshardware.com/pc-components/snag-a-quality-prebuilt-gaming-pc-with-an-rtx-5070-32gb-of-ram-and-ryzen-9-9700f-for-24-percent-off-build-would-set-you-back-usd550-more-if-you-did-it-yourself",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "GTA6主机画质曝光：PS5 Pro独占光追阴影",
+          "tag": "图形渲染",
+          "url": "https://www.ithome.com/1/034/242.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "RTX 5090电源线熔毁触发空气质量警报",
+          "tag": "供电安全",
+          "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "HMD Rise发布：内置22种印度语AI助手",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/034/228.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "技嘉GPU灯效被证实拖累游戏性能",
+          "tag": "板卡软件",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "SK拟将K-AI联盟扩至百家 建百万亿韩元生态",
+          "tag": "产业联盟",
+          "url": "https://www.ithome.com/1/034/218.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "腾讯混元发布Hy3D 3.6，3D生成按生产管线标准竞争",
+          "tag": "3D生成",
+          "url": "https://www.aitop100.cn/infomation/details/35067.html",
+          "source": "AITOP100·资讯"
+        },
+        {
+          "title": "腾讯AI内部赛马，WorkBuddy已立项推进",
+          "tag": "大厂动态",
+          "url": "https://www.qbitai.com/2026/11/513721.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
