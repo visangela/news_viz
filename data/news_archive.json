@@ -8023,281 +8023,87 @@
     "2026-11-29": {
       "chip": [
         {
-          "title": "禁售英伟达Blackwell机架现身中国数据中心",
-          "tag": "出口管制",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "华为星芒O1 Pro首销激活约4700台引回应",
-          "tag": "终端芯片",
-          "url": "https://www.ithome.com/1/034/026.htm",
+          "title": "酷态科10 Ultra充电器协议芯片缺陷致低压设备损坏",
+          "tag": "电源芯片",
+          "url": "https://www.ithome.com/1/034/044.htm",
           "source": "IT之家"
         },
         {
-          "title": "韩国总理敦促三星SK海力士扩大招聘",
-          "tag": "人才政策",
-          "url": "https://www.ithome.com/1/034/020.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "电视开机广告新规施行 小米仍存广告",
-          "tag": "平台治理",
-          "url": "https://www.ithome.com/1/034/011.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "开源鸿蒙具身智能操作系统RoboOH 2.0发布",
-          "tag": "开源系统",
-          "url": "https://www.ithome.com/1/033/980.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "Thermaltake推1299美元RTX 5060 Ti整机",
-          "tag": "消费显卡",
-          "url": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "华为星芒O1 Pro商城断货 刘赫称在补货",
-          "tag": "供应链",
-          "url": "https://www.ithome.com/1/033/976.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "冯骥长文称AI或已逐渐控制世界",
-          "tag": "产业观点",
-          "url": "https://www.ithome.com/1/033/945.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "世界最高输电铁塔检修用外骨骼机器人",
-          "tag": "端侧AI",
-          "url": "https://www.ithome.com/1/033/942.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "上海海思推Hi-OHOS融合星闪与端侧AI",
-          "tag": "芯片平台",
-          "url": "https://www.ithome.com/1/033/928.htm",
+          "title": "越狱PS5 Pro解锁GTA 6 4K 120fps性能",
+          "tag": "GPU性能",
+          "url": "https://www.ithome.com/1/034/033.htm",
           "source": "IT之家"
         }
       ],
       "memory": [
         {
-          "title": "微星2TB PCIe 5.0固态硬盘降价至每GB七美分",
-          "tag": "消费存储",
-          "url": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "集邦预计内存价格2027年企稳2028年回落",
-          "tag": "内存周期",
-          "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "韩国总理要求三星SK海力士扩大招聘与实习",
-          "tag": "人才扶持",
-          "url": "https://www.ithome.com/1/034/020.htm",
+          "title": "华为鸿蒙电脑升级新增远程PC功能",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/034/030.htm",
           "source": "IT之家"
-        },
-        {
-          "title": "三星9100 Pro 2TB固态硬盘降价49%",
-          "tag": "消费存储",
-          "url": "https://www.tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "西数6TB移动硬盘降价90美元至数月低点",
-          "tag": "外置存储",
-          "url": "https://www.tomshardware.com/pc-components/boost-your-storage-while-this-6tb-wd-my-passport-external-hard-drive-is-usd90-off-just-4-cents-per-gb-2-25-inch-drive-now-usd239",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "35美元双盘位硬盘底座支持64TB扩容",
-          "tag": "存储配件",
-          "url": "https://www.tomshardware.com/pc-components/this-nifty-usd35-dual-hard-drive-dock-can-support-up-to-64tb-of-storage-for-your-pc-clone-duplicate-and-connect-2-5-inch-and-3-5-inch-ssds-and-hdds-with-ease",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "曜越RTX 5060 Ti整机低至1299美元",
-          "tag": "整机配置",
-          "url": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
-          "source": "Tom's Hardware"
-        }
-      ],
-      "llm": [
-        {
-          "title": "Anthropic否认Claude被训练破坏工作",
-          "tag": "模型安全",
-          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "OpenAI反诉苹果施压供应商",
-          "tag": "法律诉讼",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "谷歌内部传授Gemini 4 Neon用法",
-          "tag": "模型迭代",
-          "url": "https://www.qbitai.com/2026/11/513555.html",
-          "source": "量子位"
-        },
-        {
-          "title": "8192张昇腾训出285B大模型并开源",
-          "tag": "开源",
-          "url": "https://www.qbitai.com/2026/11/513535.html",
-          "source": "量子位"
-        },
-        {
-          "title": "用Claude证黎曼猜想的数学家遭威胁",
-          "tag": "AI科研",
-          "url": "https://www.qbitai.com/2026/11/513463.html",
-          "source": "量子位"
-        },
-        {
-          "title": "卡帕西用Claude做出美国版文明游戏",
-          "tag": "应用落地",
-          "url": "https://www.qbitai.com/2026/11/513428.html",
-          "source": "量子位"
         }
       ],
       "agent": [
         {
-          "title": "Preflight CLI 本地扫描 AI 编码代理技能风险",
-          "tag": "安全工具",
-          "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+          "title": "开源项目让编程Agent反向投诉开发者",
+          "tag": "开源工具",
+          "url": "https://github.com/loayabdalslam/HR-AGENT",
           "source": "Hacker News Agent"
         },
         {
-          "title": "开源代理技能 build-from-existing 复用现有设计",
-          "tag": "开源",
-          "url": "https://github.com/ChampPhil/build-from-existing",
+          "title": "MatchBit推出AI Agent配对撮合API",
+          "tag": "Agent生态",
+          "url": "https://www.matchbit.ai/",
           "source": "Hacker News Agent"
         },
         {
-          "title": "AgentWitch 让代理经验跨会话留存",
-          "tag": "代理记忆",
-          "url": "https://www.agentwitch.com",
-          "source": "Hacker News Agent"
-        },
-        {
-          "title": "OpenLIT 关注代理生产环境静默错误",
-          "tag": "可观测性",
-          "url": "https://github.com/openlit/openlit",
-          "source": "Hacker News Agent"
-        },
-        {
-          "title": "瑞士确认首例针对本地机构的 AI 代理网络攻击",
-          "tag": "安全治理",
-          "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
-          "source": "Hacker News Agent"
-        },
-        {
-          "title": "Bitterbot 推本地优先个人代理与 P2P 技能网",
-          "tag": "本地优先",
-          "url": "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
-          "source": "Hacker News Agent"
-        },
-        {
-          "title": "Amiri Agent 用银行自身数据做风险预警",
-          "tag": "金融风控",
-          "url": "https://medium.com/@sankeerthan.kasilingam/early-warning-for-banks-checked-against-their-own-numbers-amiri-agent-on-google-cloud-1e852071227d",
-          "source": "Hacker News Agent"
-        },
-        {
-          "title": "Space Groups 为代理工作区侧栏加分组固定",
-          "tag": "开发工具",
-          "url": "https://github.com/AlexJoom/herdr-space-groups",
-          "source": "Hacker News Agent"
-        },
-        {
-          "title": "Ctxblame 用反事实回放追溯代理决策",
-          "tag": "调试归因",
-          "url": "https://github.com/kekeandzeyu/ctxblame",
-          "source": "Hacker News Agent"
-        },
-        {
-          "title": "研究：任务表述方式或影响 Claude Code 行为",
-          "tag": "代理对齐",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "title": "Pippin支持跨设备与Agent对话",
+          "tag": "Agent入口",
+          "url": "https://pippin.chat",
           "source": "Hacker News"
         },
         {
-          "title": "Voicehook让开发者语音响应编码Agent",
-          "tag": "人机协作",
-          "url": "https://voicehook.ai/",
+          "title": "开放问题库上线引导Agent攻关",
+          "tag": "应用场景",
+          "url": "https://lefttosolve.com/",
           "source": "Hacker News Agent"
         },
         {
-          "title": "零出网0.04ms防火墙管控Agent付款",
-          "tag": "支付风控",
-          "url": "https://news.ycombinator.com/item?id=50675433",
+          "title": "Google官方AI套餐接入Pi编程Agent",
+          "tag": "平台合作",
+          "url": "https://github.com/earendil-works/pi/pull/12614",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Riffsheet让编程Agent逐镜头拆解短视频",
+          "tag": "多模态",
+          "url": "https://github.com/riffkit/riffsheet",
           "source": "Hacker News Agent"
         }
       ],
       "hardware": [
         {
-          "title": "禁售英伟达Blackwell机架现身中国数据中心",
-          "tag": "出口管制",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "矿机改造跑本地AI：72GB显存跨卡池化",
-          "tag": "本地推理",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "联想来酷外骨骼机器人行者ONE开售",
-          "tag": "外骨骼",
-          "url": "https://www.ithome.com/1/034/015.htm",
+          "title": "特斯拉拟收购德国机床商Emag强化Optimus供应链",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/034/034.htm",
           "source": "IT之家"
         },
         {
-          "title": "RTX 5070 Ti游戏本降价400美元",
+          "title": "越狱PS5 Pro解锁GTA6 4K 120fps性能",
+          "tag": "游戏硬件",
+          "url": "https://www.ithome.com/1/034/033.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "戴尔承认AI PC早年操之过急如今更真实",
           "tag": "AI PC",
-          "url": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "QQ鸿蒙版支持免登录账号授权三方应用",
-          "tag": "鸿蒙生态",
-          "url": "https://www.ithome.com/1/033/997.htm",
+          "url": "https://www.ithome.com/1/034/031.htm",
           "source": "IT之家"
         },
         {
-          "title": "开源鸿蒙具身智能操作系统RoboOH 2.0发布",
-          "tag": "具身智能",
-          "url": "https://www.ithome.com/1/033/980.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "曜越RTX 5060 Ti整机低至1299美元",
-          "tag": "整机",
-          "url": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
-          "source": "Tom's Hardware"
-        },
-        {
-          "title": "美国多学区禁用谷歌AI功能并考虑弃用",
-          "tag": "平台治理",
-          "url": "https://www.ithome.com/1/033/977.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "世界最高输电铁塔检修首用外骨骼机器人",
-          "tag": "外骨骼",
-          "url": "https://www.ithome.com/1/033/942.htm",
-          "source": "IT之家"
-        },
-        {
-          "title": "上海海思发布Hi-OHOS端侧AI平台",
-          "tag": "端侧AI",
-          "url": "https://www.ithome.com/1/033/928.htm",
+          "title": "GTA6在Xbox Series S采用AMD FSR超分",
+          "tag": "超分技术",
+          "url": "https://www.ithome.com/1/034/029.htm",
           "source": "IT之家"
         }
       ]
