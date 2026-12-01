@@ -8427,6 +8427,374 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-01": {
+      "chip": [
+        {
+          "title": "vivo X500 E搭载骁龙7 Gen 4与7200mAh电池",
+          "tag": "手机芯片",
+          "url": "https://www.ithome.com/1/035/028.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "达尔优磁轴键盘采用双高速芯片方案",
+          "tag": "外设芯片",
+          "url": "https://www.ithome.com/1/035/027.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "地平线称备货可支撑4至6个月应对BIS新规",
+          "tag": "出口管制",
+          "url": "https://www.ithome.com/1/035/026.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小鹏全系车型搭载自研图灵芯片并计划外供",
+          "tag": "车企自研芯片",
+          "url": "https://www.ithome.com/1/035/025.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "微软正式终止Windows混合现实支持",
+          "tag": "平台战略",
+          "url": "https://www.ithome.com/1/035/015.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "PS5同源矿卡BC-250跑通GTA 6达35FPS",
+          "tag": "GPU复用",
+          "url": "https://www.ithome.com/1/035/012.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Q3全球NAND营收环比增23%创新高",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/034/951.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长期协议锁定NAND厂商2027至2028年过半产能",
+          "tag": "存储合约",
+          "url": "https://www.ithome.com/1/034/949.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "前GTA技术总监谈游戏暴力内容受苛责",
+          "tag": "行业文化",
+          "url": "https://www.ithome.com/1/034/903.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "HomePod mini 2海外版开放Siri AI支持",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/034/895.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "黄仁勋首次接受美国国会质询，特朗普公开力挺",
+          "tag": "出口管制",
+          "url": "https://www.ithome.com/1/034/872.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果M5芯片MacBook Air 13高配版降价400美元",
+          "tag": "终端芯片",
+          "url": "https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "Ulefone推Atom 3迷你主机 双M.2插槽",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/035/036.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "vivo X500 E现身官网 配512GB UFS 3.1",
+          "tag": "手机存储",
+          "url": "https://www.ithome.com/1/035/028.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "123云盘取消免费用户默认下载流量",
+          "tag": "云存储",
+          "url": "https://www.ithome.com/1/034/998.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Q3全球NAND营收环比增23%创新高",
+          "tag": "NAND市场",
+          "url": "https://www.ithome.com/1/034/951.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长期协议锁定NAND厂商2027-28过半产能",
+          "tag": "产能合约",
+          "url": "https://www.ithome.com/1/034/949.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果HomePod mini 2海外版开放Siri AI",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/034/895.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "机械革命无界14X新品支持96GB内存8TB存储",
+          "tag": "PC存储",
+          "url": "https://www.ithome.com/1/034/871.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "2026黑五SSD促销盘点",
+          "tag": "零售行情",
+          "url": "https://www.tomshardware.com/pc-components/ssds/best-ssd-deals-discounts-2026-deal",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "2026黑五机械硬盘促销盘点",
+          "tag": "零售行情",
+          "url": "https://www.tomshardware.com/pc-components/hdds/best-hard-drive-hdd-deals-2026-wd-seagate-toshiba",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华硕ROG G700整机配2TB存储降价500美元",
+          "tag": "整机存储",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/asus-rog-g700-prebuilt-gaming-pc-with-an-rtx-5080-is-usd500-off-4k-powerhouse-includes-core-7-270k-2tb-of-storage-and-32-gb-of-ram-for-usd3-299-99",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "苹果M5版MacBook Air 1TB机型降价400美元",
+          "tag": "终端存储",
+          "url": "https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Crucial P510 2TB PCIe 5.0固态降价45美元",
+          "tag": "固态硬盘",
+          "url": "https://www.tomshardware.com/pc-components/nab-a-fast-roomy-crucial-p510-pcie-5-0-with-2-tb-of-storage-for-usd45-off-just-what-you-need-for-a-collection-of-ever-larger-games",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Claude内部模型连发四篇密码学论文",
+          "tag": "科研范式",
+          "url": "https://www.qbitai.com/2026/12/514115.html",
+          "source": "量子位"
+        },
+        {
+          "title": "亿脑万象工业大模型联合国首发",
+          "tag": "工业大模型",
+          "url": "https://www.qbitai.com/2026/12/514071.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI呼应放缓AI但未提监管细节",
+          "tag": "行业监管",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "OpenAI新模型破解1808年画册作者之谜",
+          "tag": "模型能力",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Anthropic推迟下一代模型预训练六周",
+          "tag": "前沿竞赛",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "百川智能携手国家超算共建山东医疗平台",
+          "tag": "医疗落地",
+          "url": "https://www.qbitai.com/2026/11/513915.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Truss：面向Agent写码的编程语言发布",
+          "tag": "开发工具",
+          "url": "https://github.com/finiteloop/truss",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent候机厅：AI Agent的公共停留空间",
+          "tag": "Agent生态",
+          "url": "https://agentlayover.io",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者自托管Agent工厂的实践分享",
+          "tag": "自托管",
+          "url": "https://ajaychavda.com/blog/offload-the-commands-not-the-agents",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Kradle用Minecraft评测多Agent能力",
+          "tag": "评测基准",
+          "url": "https://www.kradle.ai",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent握有全部密钥后的安全治理难题",
+          "tag": "安全治理",
+          "url": "https://mihaisplace.com/blog/your-ai-agent-has-the-keys-to-everything-now-what",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "谷歌Antigravity撤回自定义Agent四倍涨价",
+          "tag": "平台治理",
+          "url": "https://news.ycombinator.com/item?id=50706920",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "MergeLock推出零LLM的PR门禁防测试破坏",
+          "tag": "代码可信",
+          "url": "https://darkvectorcognition.ai/mergelock/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Qentra为服务器监控提供单机Agent方案",
+          "tag": "运维监控",
+          "url": "https://qentra.it.com/server-monitoring",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Tapy发布1.2MB零依赖Rust本地Agent",
+          "tag": "本地Agent",
+          "url": "https://news.ycombinator.com/item?id=50704470",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent集群创业公司Rival获千万美元融资",
+          "tag": "创投",
+          "url": "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "4P框架定义Agent Commerce新范式",
+          "tag": "商业范式",
+          "url": "https://kenhuangus.substack.com/p/the-4p-agent-proactive-persistent",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "从零构建AI Agent的技能模块教程",
+          "tag": "开发教程",
+          "url": "https://www.ruxu.dev/articles/ai/build-an-ai-agent-skills/",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "Ulefone推Atom 3迷你主机，搭载锐龙3 7330U",
+          "tag": "迷你主机",
+          "url": "https://www.ithome.com/1/035/036.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "地平线回应BIS新规：备货可撑4至6个月",
+          "tag": "出口管制",
+          "url": "https://www.ithome.com/1/035/026.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小鹏全系车型搭载自研图灵芯片并计划外供",
+          "tag": "车载芯片",
+          "url": "https://www.ithome.com/1/035/025.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "PS5同源矿卡BC-250跑通GTA 6达35FPS",
+          "tag": "GPU再利用",
+          "url": "https://www.ithome.com/1/035/012.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "腿式机器人出口管制落地，宇树评估优必选称无影响",
+          "tag": "出口管制",
+          "url": "https://www.ithome.com/1/035/008.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "LG将在CES 2027前夕首发双足CLOiD人形机器人",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/035/005.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Q3全球NAND营收环比增23%创新高，三星领跑",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/034/951.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长期协议锁定NAND厂商2027至2028年过半产能",
+          "tag": "存储合约",
+          "url": "https://www.ithome.com/1/034/949.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "GTA6移植版跑上10年前GTX 1060，仅6到10FPS",
+          "tag": "显卡性能",
+          "url": "https://www.ithome.com/1/034/948.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果海外版HomePod mini 2开放Siri AI支持",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/034/895.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "宏碁Predator Orion游戏PC降价460美元",
+          "tag": "整机降价",
+          "url": "https://www.tomshardware.com/pc-components/nab-an-acer-predator-orion-gaming-pc-loaded-with-an-rtx-5070-ti-an-intel-core-ultra-7-and-32-gb-of-ram-at-an-all-time-low-price-with-usd460-off-save-big-on-a-machine-capable-of-4k-ray-traced-graphics",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华硕ROG Flow Z13游戏平板降价500美元",
+          "tag": "游戏平板",
+          "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
+          "source": "The Verge"
+        }
+      ],
+      "drama": [
+        {
+          "title": "即梦短剧机构伙伴计划升级，单部最高激励30万元",
+          "tag": "扶持",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260581",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "AI短剧《丑狐》爆火，反套路形象成出圈关键",
+          "tag": "内容爆款",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260574",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "高书生：短剧下一波红利在中华文化数据库",
+          "tag": "内容资产",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260587",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "B站推AI开源先锋计划，亿级流量扶持开发者",
+          "tag": "扶持",
+          "url": "https://www.qbitai.com/2026/12/514127.html",
+          "source": "量子位"
+        },
+        {
+          "title": "具身智能黑客松上演机器人煮饺子求签",
+          "tag": "赛事",
+          "url": "https://www.qbitai.com/2026/12/514038.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
