@@ -9399,6 +9399,248 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-04": {
+      "chip": [
+        {
+          "title": "英特尔发布32GB显存工作站显卡B65 Super",
+          "tag": "工作站显卡",
+          "url": "https://www.ithome.com/1/036/669.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小米旗舰智能手表开启全渠道预定",
+          "tag": "可穿戴",
+          "url": "https://www.ithome.com/1/036/640.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "马克龙呼吁欧洲自建AI与芯片能力",
+          "tag": "产业政策",
+          "url": "https://www.ithome.com/1/036/638.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美众议院委员会指控英伟达与中方有秘密协议",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "小米AI眼镜Pro曝光，搭载眼动追踪与50MP摄像头",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/036/621.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "MiniMax发布M4大模型，适配华为等国产芯片",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/036/619.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "智己LS9搭载骁龙8797芯片与30英寸6K屏",
+          "tag": "智能座舱",
+          "url": "https://www.ithome.com/1/036/604.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达GTC发布Nemotron 4等开放模型",
+          "tag": "AI模型",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源Linux英伟达驱动释放V100隐藏性能",
+          "tag": "开源驱动",
+          "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "英特尔发布32GB显存工作站显卡，强化AI推理",
+          "tag": "GPU显存",
+          "url": "https://www.ithome.com/1/036/669.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "绿联NAS私有云接入鸿蒙生态，重构存储应用",
+          "tag": "私有云存储",
+          "url": "https://www.ithome.com/1/036/668.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "OWC推雷电5双盘位RAID硬盘盒，最高64TB",
+          "tag": "外置存储",
+          "url": "https://www.ithome.com/1/036/631.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "MiniMax M4发布，适配华为950DT等国产芯片",
+          "tag": "HBM约束",
+          "url": "https://www.ithome.com/1/036/619.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "技嘉Z990主板亮相，采用双内存插槽设计",
+          "tag": "内存插槽",
+          "url": "https://www.ithome.com/1/036/608.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "DirectStorage 1.4引入Zstd压缩，纹理缩小50%",
+          "tag": "存储压缩",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Claude攻克希尔伯特空间不变子空间悬案",
+          "tag": "数学推理",
+          "url": "https://www.qbitai.com/2026/12/514860.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Provably 推出 AI 代理支付托管验证服务",
+          "tag": "支付基建",
+          "url": "https://app.getprovably.com/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "代理记忆的苦涩教训：规模优先于精巧设计",
+          "tag": "代理记忆",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "多代理分工加人工签核的生产流程实践",
+          "tag": "流程治理",
+          "url": "https://medium.com/@csdn/a-fourth-grader-built-a-playable-3d-tower-defense-game-in-10-minutes-live-at-a-conference-booth-5e0e30931946",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "微软开源 FreeHand 代理框架，决策交给模型",
+          "tag": "开源框架",
+          "url": "https://github.com/microsoft/FreeHand",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "cos-kit 发布极简多代理持久化工具包",
+          "tag": "开源工具",
+          "url": "https://github.com/elsehow/cos-kit",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "微软研究称 Bash 加 JSON 即可替代代理工具集",
+          "tag": "工具调用",
+          "url": "https://arxiv.org/abs/2612.02442",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者自建编码代理框架横向基准",
+          "tag": "基准评测",
+          "url": "https://fariszr.com/benchmarks/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Tinyagent 发布约六百行可读 ReAct 循环",
+          "tag": "开源实现",
+          "url": "https://github.com/riverlee798/tinyagent",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "CodeYam 推出面向编码代理的免费软件工厂",
+          "tag": "开发流水线",
+          "url": "https://github.com/codeyam-ai/codespaces-starter",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Rev.ng Studio 推出面向代理的反编译工具",
+          "tag": "逆向工程",
+          "url": "https://rev.ng/blog/introducing-revng-studio",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "混合沙箱方案将编码Agent算力成本降65%",
+          "tag": "降本增效",
+          "url": "https://getfloo.com/blog/introducing-hybrid-sandboxes",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Macotron以QuickJS打造Agent就绪菜单栏插件",
+          "tag": "桌面Agent",
+          "url": "https://macotron.statico.io/",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "微信安卓8.0.81内测版发布，包体282MB",
+          "tag": "移动应用",
+          "url": "https://www.ithome.com/1/036/647.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美众院委员会指控英伟达与中方存在秘密协议",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "小米AI眼镜Pro曝光，新增眼动追踪12月10日发布",
+          "tag": "智能眼镜",
+          "url": "https://www.ithome.com/1/036/621.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "丰田拟削减8万亿日元现金储备投向研发",
+          "tag": "自动驾驶",
+          "url": "https://www.ithome.com/1/036/615.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达GTC发布Nemotron 4 Super等开源模型",
+          "tag": "开源模型",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Omdia：2031年人形机器人出货将超112万台",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/036/596.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "RTX 5070 Ti整机降价730美元至2479美元",
+          "tag": "游戏PC",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源Linux英伟达驱动解锁V100隐藏性能",
+          "tag": "开源驱动",
+          "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "AMD发布AM5插槽Ryzen 8000系列APU",
+          "tag": "端侧AI",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "11月AI剧漫剧百强榜：榜首破40亿，仿真人强势",
+          "tag": "榜单数据",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260656",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
