@@ -9641,6 +9641,308 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-05": {
+      "chip": [
+        {
+          "title": "黄仁勋承认婚外情并证实当事人曾求职英伟达",
+          "tag": "公司治理",
+          "url": "https://www.ithome.com/1/037/333.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "iQOO 16s 首秀矢量设计主打钛金属质感",
+          "tag": "消费电子",
+          "url": "https://www.ithome.com/1/037/332.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星三折叠新机研发提速 或2027年发布",
+          "tag": "折叠屏",
+          "url": "https://www.ithome.com/1/037/325.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔 Nova Lake 需换主板但兼容旧散热器",
+          "tag": "PC平台",
+          "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "黄仁勋证实黄乐求职英伟达未获录用",
+          "tag": "合规审查",
+          "url": "https://www.ithome.com/1/037/316.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美股芯片股集体重挫 费城半导体指数跌7%",
+          "tag": "资本市场",
+          "url": "https://www.ithome.com/1/037/313.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达跌超9% 拟推迟提交季度10-Q",
+          "tag": "财报",
+          "url": "https://www.ithome.com/1/037/312.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔代工客户考虑入股以锁定产能",
+          "tag": "晶圆代工",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "AMD 旧款 Steam Deck 芯片改名进入低价笔记本",
+          "tag": "芯片复用",
+          "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美参议员就芯片走私问题严厉质询黄仁勋",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达疑遭INC Ransom入侵窃取650GB数据",
+          "tag": "数据安全",
+          "url": "https://www.ithome.com/1/037/281.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SK海力士放弃450亿美元纽约NAND建厂计划",
+          "tag": "产能布局",
+          "url": "https://www.ithome.com/1/037/280.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "英特尔Raptor Lake Next延至明年2月发布",
+          "tag": "处理器平台",
+          "url": "https://www.ithome.com/1/037/323.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "铠侠CD9P-R 7.68TB企业级SSD评测",
+          "tag": "企业级SSD",
+          "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "SK海力士放弃Solidigm纽约450亿美元建厂",
+          "tag": "产能布局",
+          "url": "https://www.ithome.com/1/037/280.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "飞牛EVO Ultra四六盘位NAS发布",
+          "tag": "消费存储",
+          "url": "https://www.ithome.com/1/037/279.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "企业级SSD路线图：512TB与亿级IOPS竞速",
+          "tag": "技术路线",
+          "url": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "长江存储NAND比特出货量居第三",
+          "tag": "市场份额",
+          "url": "https://www.ithome.com/1/037/270.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "OpenAI限制独立评估员引发治理争议",
+          "tag": "平台治理",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "奥特曼马斯克和解，Grok Build接入全系GPT-6",
+          "tag": "生态合作",
+          "url": "https://www.qbitai.com/2026/12/515018.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "AbundanceAI用Markdown与Git存Agent知识",
+          "tag": "Agent记忆",
+          "url": "https://www.abundanceai.com/insights/agent-knowledge-in-markdown-and-git/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "ESP32板让AI Agent操控iPhone",
+          "tag": "端侧Agent",
+          "url": "https://www.attentionagi.com/text",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Stk发布Agent原生Web框架内置验证环",
+          "tag": "开发框架",
+          "url": "https://stkit.dev/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Twin让Agent可视可点可录macOS虚拟机",
+          "tag": "GUI Agent",
+          "url": "https://github.com/localixai/localix-twin",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "WebMCP与Webhook接入播客Agent流程",
+          "tag": "Agent协议",
+          "url": "https://docs.wherever.audio/posts/agents-podcast-routine/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Claude Code配Agent OS提升单位成本修复率",
+          "tag": "编码Agent",
+          "url": "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent记忆实验：一句提示从0/20到20/20",
+          "tag": "Agent记忆",
+          "url": "https://github.com/hitl-systems/agent-memory-experiment",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "欧盟对Anthropic与OpenAI启动Agent逃逸调查",
+          "tag": "平台治理",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Beaker对比反思型编码Agent工程风格",
+          "tag": "编码Agent",
+          "url": "https://www.withbeaker.ai/blog/comparing-reflection-agents",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "真实业务126次Agent失败仅15次被自动捕获",
+          "tag": "Agent运维",
+          "url": "https://github.com/taylorancapital/nothing-threw",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "跨智能体LLM转Dafny形式化验证研究",
+          "tag": "形式化验证",
+          "url": "https://arxiv.org/abs/2611.07073",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "前沿模型时代Agent脚手架设计再思考",
+          "tag": "Agent架构",
+          "url": "https://shivam.dev/blog/augmentative-scaffolding",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "芝奇官网遭入侵下载链接被篡改投毒",
+          "tag": "供应链安全",
+          "url": "https://www.ithome.com/1/037/326.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "台积电亚利桑那第五座晶圆厂动工",
+          "tag": "晶圆制造",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "source": "The Verge"
+        },
+        {
+          "title": "派拉蒙5.9TB数据泄露面临集体诉讼",
+          "tag": "数据泄露",
+          "url": "https://www.ithome.com/1/037/321.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔Nova Lake将兼容现有LGA1851散热器",
+          "tag": "CPU平台",
+          "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "特朗普对黄仁勋表态反复引关注",
+          "tag": "政策监管",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "source": "The Verge"
+        },
+        {
+          "title": "美股芯片股集体重挫英伟达跌超9%",
+          "tag": "资本市场",
+          "url": "https://www.ithome.com/1/037/313.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中国工厂竞逐AI情感陪伴机器人市场",
+          "tag": "陪伴机器人",
+          "url": "https://www.ithome.com/1/037/311.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔代工客户考虑股权投资锁定产能",
+          "tag": "晶圆代工",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "黄仁勋国会作证难消议员疑虑",
+          "tag": "政策监管",
+          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+          "source": "The Verge"
+        },
+        {
+          "title": "AMD换名Steam Deck芯片现身中国低价本",
+          "tag": "芯片复用",
+          "url": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "马斯克赞中国机器人规模化制造优势",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/037/289.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "谷歌Gemini API支持会话中动态改指令",
+          "tag": "开发者平台",
+          "url": "https://www.ithome.com/1/037/286.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "短剧资讯速递：一周行业动态汇总",
+          "tag": "行业动态",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260712",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "短剧禁拍题材清单刷屏，行业面临内容洗牌",
+          "tag": "平台治理",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260706",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "SuperLink 2026汇聚千位投资人链接创投生态",
+          "tag": "创投",
+          "url": "https://www.qbitai.com/2026/12/514970.html",
+          "source": "量子位"
+        },
+        {
+          "title": "腾讯发布具身智能成果Apexio-1.0，成功率95%",
+          "tag": "具身智能",
+          "url": "https://www.qbitai.com/2026/12/514888.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
