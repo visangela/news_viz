@@ -9943,6 +9943,290 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-06": {
+      "chip": [
+        {
+          "title": "韩出口破万亿，三星SK海力士高管获最高勋章",
+          "tag": "产业政策",
+          "url": "https://www.ithome.com/1/037/548.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "埃安喊话特斯拉比拼智驾纽北2.0",
+          "tag": "智能驾驶",
+          "url": "https://www.ithome.com/1/037/547.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Take-Two九天封禁近1.39万GitHub仓库",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/037/543.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "W-UFCS无线快充研讨会定档12月15日",
+          "tag": "快充标准",
+          "url": "https://www.ithome.com/1/037/540.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔9倍光罩AI芯片封装启动量产",
+          "tag": "先进封装",
+          "url": "https://www.ithome.com/1/037/539.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "特斯拉Terafab芯片厂2028年底规模量产",
+          "tag": "晶圆制造",
+          "url": "https://www.ithome.com/1/037/499.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "豪威84亿收购镭芯光电遭上交所问询",
+          "tag": "并购重组",
+          "url": "https://www.ithome.com/1/037/498.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中企用16块英伟达A800训练卫星AI后售伊",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "百思买保修维修被指调换用户4TB固态硬盘",
+          "tag": "存储安全",
+          "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "祖冲之3.2号实现表面码逻辑运算演示",
+          "tag": "量子计算",
+          "url": "https://www.ithome.com/1/037/558.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美居民起诉微软AI数据中心噪音扰民",
+          "tag": "数据中心",
+          "url": "https://www.ithome.com/1/037/556.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "惠普暗影精灵15游戏本降价890美元",
+          "tag": "消费电子",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开发者让DOS与Win3.1支持现代存储音频",
+          "tag": "开源项目",
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "123云盘会员改版基础套餐降至15元",
+          "tag": "云存储",
+          "url": "https://www.ithome.com/1/037/552.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "韩国出口首破万亿美元 存储双雄获勋章",
+          "tag": "产业政策",
+          "url": "https://www.ithome.com/1/037/548.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔9倍光罩AI芯片封装启动量产",
+          "tag": "先进封装",
+          "url": "https://www.ithome.com/1/037/539.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光退出手机NAND业务专注数据中心SSD",
+          "tag": "存储战略",
+          "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "特斯拉Terafab芯片厂2027年调试设备",
+          "tag": "芯片制造",
+          "url": "https://www.ithome.com/1/037/499.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "OpenAI与Anthropic回应新密码学漏洞称非即时威胁",
+          "tag": "模型安全",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "DeepSeek改造循环Transformer，4张GPU跑8轮",
+          "tag": "模型架构",
+          "url": "https://www.qbitai.com/2026/12/515552.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Anthropic公开Claude预训练loss曲线，算力消耗低于预期",
+          "tag": "训练效率",
+          "url": "https://www.qbitai.com/2026/12/515539.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI宣称证伪四维光滑庞加莱猜想",
+          "tag": "AI科研",
+          "url": "https://www.qbitai.com/2026/12/515507.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Claude之父谈黄仁勋与Anthropic内部文化",
+          "tag": "公司治理",
+          "url": "https://www.qbitai.com/2026/12/515393.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI年化收入约500亿美元，季度增长停滞",
+          "tag": "财报",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Status Pane：终端面板实时引导Agent计划",
+          "tag": "Agent工具",
+          "url": "https://github.com/naorlov/status-pane",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "研究：跨Agent复用KV缓存损害决策保真度",
+          "tag": "多Agent",
+          "url": "https://arxiv.org/abs/2612.03697",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Meetwing：让AI Agent替你安排线下聚会",
+          "tag": "生活Agent",
+          "url": "https://meetwing.app/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Gojent：面向Go语言的轻量类型化Agent运行时",
+          "tag": "开源",
+          "url": "https://gojent.com/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Mistral推出Vibe编码Agent，主打大型代码库",
+          "tag": "编码Agent",
+          "url": "https://mistral.ai/products/vibe/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Reactive Agent Filesystem：Agent文件系统新方案",
+          "tag": "Agent基建",
+          "url": "https://github.com/chativy/raf",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "OpenAI开源mcpfs：MCP文件系统工具集",
+          "tag": "MCP生态",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "Hacker News"
+        },
+        {
+          "title": "社区讨论：Agent是否曾突破安全护栏",
+          "tag": "Agent安全",
+          "url": "https://news.ycombinator.com/item?id=50772653",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Roundtable-agent：Claude Code主持安卓多应用协作",
+          "tag": "多Agent",
+          "url": "https://github.com/bluelikeness/roundtable-agent",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "企业Agent治理与安全框架发布",
+          "tag": "平台治理",
+          "url": "https://luciobaiocchi.com/blog/agent-governance-security-framework",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "武汉理工1999年Agent论文重火，满篇当今热词",
+          "tag": "技术考古",
+          "url": "https://www.qbitai.com/2026/12/515519.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Agent Hub开源：一个界面统管Codex、Claude与OpenCode",
+          "tag": "开源",
+          "url": "https://github.com/zzy35150310/agent-hub",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "惠普暗影精灵15直降890美元，搭RTX 5070",
+          "tag": "游戏本",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开发者让DOS与Win3.1支持现代硬件驱动",
+          "tag": "兼容适配",
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Take-Two九天内封禁近1.39万GitHub仓库",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/037/543.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "geohot承认AI编程能力已超越自己",
+          "tag": "AI编程",
+          "url": "https://www.ithome.com/1/037/528.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "特斯拉Terafab芯片厂拟建全球最大建筑",
+          "tag": "芯片制造",
+          "url": "https://www.ithome.com/1/037/499.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "RTX 5060 Ti整机降价660美元至1639美元",
+          "tag": "整机促销",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd660-discount-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-now-usd1-639-liquid-cooled-skytech-rig-features-an-eight-core-amd-cpu-16gb-ddr-and-a-1tb-ssd",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "中企用16块A800训练军事识别AI并售星给伊朗",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "超频玩家借Claude破解RTX 3050功耗瓶颈",
+          "tag": "AI调优",
+          "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "红果AI短剧激励大赛加码7品类最高50万",
+          "tag": "扶持",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260726",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
