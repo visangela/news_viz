@@ -10227,6 +10227,244 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-07": {
+      "chip": [
+        {
+          "title": "超300家公司向俄输送1.08亿美元英伟达GPU",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美司法部长称无证据显示英伟达及黄仁勋犯罪",
+          "tag": "监管调查",
+          "url": "https://www.ithome.com/1/037/788.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美多家科技巨头设作战室模拟国会质询",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/037/786.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长虹熊猫懒Pro电视发布 内置虹图IG画质芯片",
+          "tag": "画质芯片",
+          "url": "https://www.ithome.com/1/037/784.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "塔罗斯的法则3定档2027年3月 登陆多平台",
+          "tag": "游戏硬件",
+          "url": "https://www.ithome.com/1/037/781.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "纽约州High NA EUV光刻中心启动研发",
+          "tag": "光刻设备",
+          "url": "https://www.ithome.com/1/037/774.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "岚图泰山2027款将上市 搭载华为智驾与鸿蒙座舱",
+          "tag": "汽车芯片",
+          "url": "https://www.ithome.com/1/037/769.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源英伟达GPU驱动将移植Windows平台",
+          "tag": "开源驱动",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "吉利星越L PLUS上市 搭载骁龙8295座舱芯片",
+          "tag": "座舱芯片",
+          "url": "https://www.ithome.com/1/037/762.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达621.47驱动致黑屏与虚幻5游戏崩溃",
+          "tag": "GPU驱动",
+          "url": "https://www.ithome.com/1/037/760.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "MiniMax发明MSA稀疏注意力以降低HBM依赖",
+          "tag": "架构创新",
+          "url": "https://www.ithome.com/1/037/750.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Colossus 2电力容量30天内翻倍至2.5GW",
+          "tag": "算力基建",
+          "url": "https://www.ithome.com/1/037/720.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "中国选手夺2026微软Excel世锦赛冠军",
+          "tag": "赛事",
+          "url": "https://www.ithome.com/1/037/787.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "《塔罗斯的法则3》定档2027年3月",
+          "tag": "游戏硬件",
+          "url": "https://www.ithome.com/1/037/781.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达621.47驱动致黑屏与虚幻5崩溃",
+          "tag": "显卡驱动",
+          "url": "https://www.ithome.com/1/037/760.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "MiniMax自研MSA降低HBM依赖并转存SSD",
+          "tag": "AI存储",
+          "url": "https://www.ithome.com/1/037/750.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SK海力士明年停产24GB LPDDR5X移动内存",
+          "tag": "DRAM",
+          "url": "https://www.ithome.com/1/037/716.htm",
+          "source": "IT之家"
+        }
+      ],
+      "agent": [
+        {
+          "title": "NTXM推出Agent专属浏览器Browser Mini",
+          "tag": "Agent入口",
+          "url": "https://www.ntxm.org/products/techxcelerate/browser-mini/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者因Agent不听话自建路径锁沙箱",
+          "tag": "Agent安全",
+          "url": "https://uneven.dev",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Brood Agent开源Elixir版RLM代码模式框架",
+          "tag": "开源框架",
+          "url": "https://broodagent.com/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "社区质疑编码Agent CLI封装方案脆弱性",
+          "tag": "生态风险",
+          "url": "https://news.ycombinator.com/item?id=50786749",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Overload推出Mac端Agent能耗监控工具",
+          "tag": "可观测性",
+          "url": "https://overloadmac.com/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "团队构建极简Agent内核sikemux",
+          "tag": "Agent内核",
+          "url": "https://sikemux.com/blog/bare-minimum-agent-kernel",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "LilCaddie主张Agent状态外置到框架之外",
+          "tag": "状态管理",
+          "url": "https://willcooley.github.io/lilcaddie/#top",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "论文拆解可验证金融Agent工作流技能溢价",
+          "tag": "金融Agent",
+          "url": "https://arxiv.org/abs/2610.03564",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "BBC记者让Agent打理生活称其过度保护",
+          "tag": "Agent治理",
+          "url": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Maximem比较原始事件日志与工程化Agent记忆",
+          "tag": "Agent记忆",
+          "url": "https://www.maximem.ai/blog/raw-event-log-vs-agent-memory",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源项目Agent Barter探索智能体间物物交换协议",
+          "tag": "开源",
+          "url": "https://github.com/brinker-ai/agent-barter",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者称iTerm2足以替代专用Agent编排器",
+          "tag": "工具链",
+          "url": "https://github.com/mkagenius/terminal-skinner",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "超300家公司违规向俄输送1.08亿美元英伟达GPU",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Steam上线从零搭建GPU模拟游戏",
+          "tag": "游戏科普",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "《塔罗斯的法则3》定档2027年3月发售",
+          "tag": "游戏硬件",
+          "url": "https://www.ithome.com/1/037/781.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小鹏人形机器人预计2027年1月硬件量产",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/037/777.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源英伟达GPU驱动将移植Windows平台",
+          "tag": "开源驱动",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达621.47驱动被曝黑屏与虚幻5崩溃",
+          "tag": "显卡驱动",
+          "url": "https://www.ithome.com/1/037/760.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小鹏员工规模超3.5万人创历史新高",
+          "tag": "企业动态",
+          "url": "https://www.ithome.com/1/037/758.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "摩尔线程交付2万卡GPU集群并点亮",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/037/721.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SK海力士明年停产24GB LPDDR5X移动内存",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/037/716.htm",
+          "source": "IT之家"
+        }
+      ]
     }
   }
 }
