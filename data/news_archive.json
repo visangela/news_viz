@@ -10465,6 +10465,308 @@
           "source": "IT之家"
         }
       ]
+    },
+    "2026-12-08": {
+      "chip": [
+        {
+          "title": "海光信息本月发布深算四号国产高端GPU",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/038/490.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "谷歌终止Pixel 6系列软件更新支持",
+          "tag": "终端芯片",
+          "url": "https://www.ithome.com/1/038/487.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想来酷FlowOpen AI耳机599元开售",
+          "tag": "AI终端",
+          "url": "https://www.ithome.com/1/038/486.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "岚图泰山上市搭载800V碳化硅平台",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/038/480.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星S27 Ultra国际版或无毫米波5G",
+          "tag": "射频基带",
+          "url": "https://www.ithome.com/1/038/469.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达季报延期部分董事倾向再推迟",
+          "tag": "财报",
+          "url": "https://www.ithome.com/1/038/430.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英国1.468亿英镑扶持三家AI芯片初创",
+          "tag": "扶持",
+          "url": "https://www.ithome.com/1/038/419.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达聘猎头寻首任首席合规官",
+          "tag": "公司治理",
+          "url": "https://www.ithome.com/1/038/404.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "骁龙8 Elite Gen 7与Extreme版同步规划",
+          "tag": "移动芯片",
+          "url": "https://www.ithome.com/1/038/396.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "段永平称Claude已写99%代码引热议",
+          "tag": "AI编程",
+          "url": "https://www.ithome.com/1/038/388.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Mini LED价格下探带动高端电视出货增31%",
+          "tag": "显示面板",
+          "url": "https://www.ithome.com/1/038/379.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "香橙派发布海思Hi3403 AI视觉开发板",
+          "tag": "边缘AI芯片",
+          "url": "https://www.ithome.com/1/038/358.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "映泰推出无风扇工业边缘计算系统",
+          "tag": "边缘计算",
+          "url": "https://www.ithome.com/1/038/481.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英国1.47亿英镑扶持三家AI芯片初创",
+          "tag": "扶持",
+          "url": "https://www.ithome.com/1/038/419.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "原生Wayland文件管理器Luciole 1.0发布",
+          "tag": "开源软件",
+          "url": "https://www.ithome.com/1/038/410.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "香橙派海思Hi3403开发板提供10.4TOPS算力",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/038/358.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "存储成本上升致Q3手机芯片出货下滑22%",
+          "tag": "存储成本",
+          "url": "https://www.ithome.com/1/038/354.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中国拟管制3D NAND键合技术出口",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-country-s-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "RTX 5060游戏PC降价412美元至1187美元",
+          "tag": "消费整机",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd412-on-an-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ram-now-usd1-187-extra-5-percent-off-the-sale-price-on-this-budget-friendly-abs-cyclone-machine-with-a-10-core-intel-cpu-and-1tb-ssd",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "讯飞医疗影像大模型万例盲测登顶哈佛榜单",
+          "tag": "医疗AI",
+          "url": "https://www.qbitai.com/2026/12/515891.html",
+          "source": "量子位"
+        },
+        {
+          "title": "英伟达与监管秘密协议助中国AI实验室追赶",
+          "tag": "算力供应链",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "OpenAI申请驳回校园枪击诉讼遭法官拒绝封存",
+          "tag": "平台治理",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Zurah推出组织级Agent漂移检测工具",
+          "tag": "Agent运维",
+          "url": "https://zurah.ai",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent Capsule实现跨框架上下文迁移",
+          "tag": "开源",
+          "url": "https://github.com/agentcapsule/agent-capsule",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源编码Agent Vesper登陆终端与桌面",
+          "tag": "编码Agent",
+          "url": "https://github.com/Kernel-Hunter/vesper",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Frostbyte推面向Claude Code的轻量项目管理",
+          "tag": "Agent工具链",
+          "url": "https://getfrostbyte.dev/?via=hn",
+          "source": "Hacker News"
+        },
+        {
+          "title": "AutoCua称浏览器Agent基准达99.84%新高",
+          "tag": "基准评测",
+          "url": "https://news.ycombinator.com/item?id=50801818",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者复盘AI Agent从创意到上架全流程",
+          "tag": "应用落地",
+          "url": "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "USB-terminal-MCP让Agent接管任意电脑终端",
+          "tag": "MCP协议",
+          "url": "https://github.com/stefanozampieri/usb-terminal-mcp",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent-librarian清理Claude Code记忆陈旧内容",
+          "tag": "记忆管理",
+          "url": "https://github.com/gesposito/agent-librarian",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Actava推出Agent Cloud自动化FDE工作流",
+          "tag": "企业Agent",
+          "url": "https://cloud.actava.ai/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "谷歌工程师分享生产级Agent循环构建方法",
+          "tag": "工程实践",
+          "url": "https://twitter.com/GoogleCloudTech/status/2129999268446400616",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "SRE智能体能否自我迭代升级",
+          "tag": "智能体运维",
+          "url": "https://cloudywithachanceoflatency.net/blog_06-sre-singularity.html",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Squint设计画廊让Agent学习用户品味",
+          "tag": "个性化推荐",
+          "url": "https://squint.to",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "韩国出台公职招聘考试防AI作弊指导方针",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/038/491.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "海光信息本月将发布国产高端GPU深算四号",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/038/490.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "映泰推出无风扇工业边缘计算系统",
+          "tag": "边缘计算",
+          "url": "https://www.ithome.com/1/038/481.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "暴雪承诺《风暴英雄》不再回到维护模式",
+          "tag": "游戏运营",
+          "url": "https://www.ithome.com/1/038/479.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Meta智能体Muse接入苹果CarPlay",
+          "tag": "车载AI",
+          "url": "https://www.ithome.com/1/038/412.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "原生Wayland文件管理器Luciole 1.0发布",
+          "tag": "开源软件",
+          "url": "https://www.ithome.com/1/038/410.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "谷歌招聘信息透露Gemini App将接入广告",
+          "tag": "商业化",
+          "url": "https://www.ithome.com/1/038/408.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AMD收购机器人仿真企业Robotec.ai",
+          "tag": "物理AI",
+          "url": "https://www.ithome.com/1/038/386.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "兵器工业集团扛枪机器蜘蛛亮相中国航展",
+          "tag": "机器人",
+          "url": "https://www.ithome.com/1/038/381.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "特斯拉电池生产副总裁离职，马斯克抓电芯产量",
+          "tag": "人事变动",
+          "url": "https://www.ithome.com/1/038/369.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "香橙派海思Hi3403开发板发布，10.4TOPS算力",
+          "tag": "边缘计算",
+          "url": "https://www.ithome.com/1/038/358.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "宏碁掌机1300美元首发价被证实为短期促销",
+          "tag": "游戏硬件",
+          "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+          "source": "The Verge"
+        }
+      ],
+      "drama": [
+        {
+          "title": "江苏立台账宁夏冲装机，短剧算法动大屏坐标",
+          "tag": "平台治理",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260803",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "阿里视频合体首作HappyWan实测准SOTA",
+          "tag": "视频模型",
+          "url": "https://www.qbitai.com/2026/12/515917.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
