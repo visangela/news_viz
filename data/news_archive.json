@@ -10767,6 +10767,338 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-09": {
+      "chip": [
+        {
+          "title": "开源Rust英伟达Win11驱动项目启动",
+          "tag": "开源驱动",
+          "url": "https://www.ithome.com/1/039/043.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星S28系列电池有望冲击6000mAh",
+          "tag": "电池材料",
+          "url": "https://www.ithome.com/1/038/993.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星发布P7 Wanderer移动固态硬盘",
+          "tag": "存储产品",
+          "url": "https://www.ithome.com/1/038/991.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "G-SYNC钟摆测试时隔13年上浏览器",
+          "tag": "显示技术",
+          "url": "https://www.ithome.com/1/038/987.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中科曙光将发国产GPU超节点产品",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/038/984.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Magnitude本地推理Qwen4提速近3倍",
+          "tag": "AI推理",
+          "url": "https://www.ithome.com/1/038/982.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达621.47驱动1% Lows最高降18%",
+          "tag": "驱动软件",
+          "url": "https://www.ithome.com/1/038/971.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "台积电称设备交付滞后制约AI芯片供给",
+          "tag": "晶圆代工",
+          "url": "https://www.ithome.com/1/038/967.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "2027款惠普HyperX Omen 16实物首曝",
+          "tag": "PC平台",
+          "url": "https://www.ithome.com/1/038/966.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星145亿美元收购散热商Modexus",
+          "tag": "数据中心散热",
+          "url": "https://www.ithome.com/1/038/964.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星电视云端畅玩GTA6，无需Xbox主机",
+          "tag": "云游戏",
+          "url": "https://www.ithome.com/1/038/962.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中电子公司CEO因涉英伟达芯片走私被起诉",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "System76推英特尔平台Linux迷你主机",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/039/005.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "西数TrackFlex实现CMR与SMR切换",
+          "tag": "存储技术",
+          "url": "https://www.ithome.com/1/038/997.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星发布磁吸USB 40Gbps移动固态",
+          "tag": "消费存储",
+          "url": "https://www.ithome.com/1/038/991.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小米18双2亿影像，卢伟冰称内存涨价",
+          "tag": "内存涨价",
+          "url": "https://www.ithome.com/1/038/989.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中科曙光将发国产GPU超节点产品",
+          "tag": "算力集群",
+          "url": "https://www.ithome.com/1/038/984.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Magnitude提速Qwen4本地推理近3倍",
+          "tag": "本地推理",
+          "url": "https://www.ithome.com/1/038/982.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达621.47驱动拖累游戏1%低帧",
+          "tag": "显卡驱动",
+          "url": "https://www.ithome.com/1/038/971.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星145亿美元收购散热商Modexus",
+          "tag": "数据中心散热",
+          "url": "https://www.ithome.com/1/038/964.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Nothing推199美元AI录音耳机",
+          "tag": "AI硬件",
+          "url": "https://www.ithome.com/1/038/957.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Cohesity推430TB全闪阵列替代机械盘",
+          "tag": "全闪存",
+          "url": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "阿里Qwen4将200亿参数卸载至SSD或内存",
+          "tag": "存储架构",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "玩家用电熨斗将GTX 970显存翻倍至8GB",
+          "tag": "显存改装",
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Anthropic禁止Claude用于加密算法漏洞研究",
+          "tag": "安全护栏",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "纽约时报起诉SpaceXAI训练Grok侵权",
+          "tag": "版权诉讼",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Grubhub联创AI点餐公司Bites融资600万美元",
+          "tag": "AI应用",
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "GPT-6.3与Sonnet 5.6疑似提前泄露",
+          "tag": "基座模型",
+          "url": "https://www.qbitai.com/2026/12/515954.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Nous Research 推出 Hermes AI Agent 官网",
+          "tag": "智能体产品",
+          "url": "https://hermesagent.com",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Dial 编码智能体获开发者高评价",
+          "tag": "编码智能体",
+          "url": "https://dial.rootatlas.dev/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "hubnx 推出行动前先询问的个人智能体",
+          "tag": "人机协同",
+          "url": "https://github.com/hubnx/agent",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Slashbooks 开源由智能体驱动的记账工具",
+          "tag": "垂直应用",
+          "url": "https://github.com/giltotherescue/slashbooks",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "新浏览器引擎向智能体反馈点击无效",
+          "tag": "浏览器智能体",
+          "url": "https://protocolis.co/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "评论文章追问智能体归属与责任边界",
+          "tag": "平台治理",
+          "url": "https://joshstrange.com/2026/12/08/whose-agent-is-it-anyway/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "亚马逊拦截智能体购物 沃尔玛放行结账",
+          "tag": "代理电商",
+          "url": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "PiChamber 实现编码智能体会话跨端续用",
+          "tag": "跨端协同",
+          "url": "https://github.com/RyderAsKing/PiChamber",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent Commerce Ratings 评估电商智能体就绪度",
+          "tag": "代理电商",
+          "url": "https://agentcommerceratings.com/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agentcop 为智能体配置文件提供静态检查",
+          "tag": "开发工具",
+          "url": "https://github.com/ancker1/agentcop",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "新工具框架提升带工具Agent安全性",
+          "tag": "Agent安全",
+          "url": "https://appliedingenuity.substack.com/p/a-harness-that-makes-agent-with-tools",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent排期冲击创作者时间管理",
+          "tag": "人机协作",
+          "url": "https://franciscotrindade.me/blog/makers-schedule-agents-schedule/",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "Anthropic自研机器人并招聘硬件安全研究员",
+          "tag": "机器人",
+          "url": "https://www.ithome.com/1/038/999.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "生数科技开源Vidu S3实时视频模型",
+          "tag": "开源",
+          "url": "https://www.ithome.com/1/038/998.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中科曙光将发国产GPU超节点对标NVL72",
+          "tag": "算力集群",
+          "url": "https://www.ithome.com/1/038/984.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Magnitude新版本地提速Qwen4近3倍",
+          "tag": "本地推理",
+          "url": "https://www.ithome.com/1/038/982.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达621.47驱动游戏1%低帧最高降18%",
+          "tag": "显卡驱动",
+          "url": "https://www.ithome.com/1/038/971.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "2027款惠普HyperX Omen 16实物首曝",
+          "tag": "游戏本",
+          "url": "https://www.ithome.com/1/038/966.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果拟2027年推带机械臂HomeView",
+          "tag": "桌面机器人",
+          "url": "https://www.ithome.com/1/038/959.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中国电子公司CEO因涉英伟达芯片走私被起诉",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "64台英伟达B300服务器经日本走私中国",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美司法部指Megaspeed涉英伟达芯片走私",
+          "tag": "出口管制",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "source": "The Verge"
+        },
+        {
+          "title": "开源先驱称黄仁勋力推开放权重AI招致打压",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英特尔Nova Lake旗舰CPU NPU性能曝光",
+          "tag": "端侧AI",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "微短剧《永安1号密档》启动新闻发布会举办",
+          "tag": "项目启动",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260846",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
