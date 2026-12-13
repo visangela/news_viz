@@ -12041,6 +12041,260 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-13": {
+      "chip": [
+        {
+          "title": "华为平板支持近600款鸿蒙PC应用",
+          "tag": "生态融合",
+          "url": "https://www.ithome.com/1/041/105.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "海信32英寸4K闺蜜机6999元发售",
+          "tag": "消费终端",
+          "url": "https://www.ithome.com/1/041/103.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "冯骥评GPT-6.3：真正冲击未开始",
+          "tag": "算力需求",
+          "url": "https://www.ithome.com/1/041/099.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "荣耀7.5英寸插卡平板12月30日发布",
+          "tag": "终端芯片",
+          "url": "https://www.ithome.com/1/041/092.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "徐直军：提前做好AI产能与国产化替代",
+          "tag": "国产替代",
+          "url": "https://www.ithome.com/1/041/086.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔大缓存游戏芯片跑分挑战AMD",
+          "tag": "CPU竞争",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "节前整机促销最低1099美元起",
+          "tag": "GPU渠道",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "台积电与TeraFab挖角三星德州工程师",
+          "tag": "人才争夺",
+          "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "七彩虹X870E黑火神主板强化DDR5超频",
+          "tag": "内存超频",
+          "url": "https://www.ithome.com/1/041/121.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小米YU7后排屏被解锁并获Root权限",
+          "tag": "车机存储",
+          "url": "https://www.ithome.com/1/041/119.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "凌华工业主板支持Nova Lake S与DDR5",
+          "tag": "工业存储",
+          "url": "https://www.ithome.com/1/041/117.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "海信闺蜜机X8 Pro Max配8+256GB存储",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/041/103.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Tom's Hardware探讨闪存价格走势",
+          "tag": "闪存价格",
+          "url": "https://www.tomshardware.com/pc-components/ram/read-toms-hardware-ad-free-and-dive-into-this-weeks-premium-exclusives-flash-prices-drop-testing-memory-speeds-on-zen-5-ai-memory-offloading-and-qwen4-goes-local",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "海盗船千美元内存条包装简陋引争议",
+          "tag": "内存渠道",
+          "url": "https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "前OpenAI与Anthropic安全人士推动立法约束老东家",
+          "tag": "平台治理",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "OpenAI据报11月营收大幅不及预期",
+          "tag": "财报",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Qwen-SVG实现纯代码生成有声视频",
+          "tag": "多模态",
+          "url": "https://www.qbitai.com/2026/12/516721.html",
+          "source": "量子位"
+        },
+        {
+          "title": "酷哇科技称机器人需养成物理直觉",
+          "tag": "具身智能",
+          "url": "https://www.qbitai.com/2026/12/516713.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "开源平台发布72个可复制Agent例程库",
+          "tag": "开源生态",
+          "url": "https://agentroutines.si/r",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "论文称编码Agent框架致推理成本翻倍",
+          "tag": "成本效率",
+          "url": "https://arxiv.org/abs/2612.05657",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者称Superpowers插件反拖累编码Agent",
+          "tag": "工具链",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "论文探讨用户对Agent记忆的控制权",
+          "tag": "数据治理",
+          "url": "https://arxiv.org/abs/2612.16892",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "慢节奏SIM游戏以MCP协议接入AI Agent",
+          "tag": "协议生态",
+          "url": "https://eremoterra.com/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "论文提出异构Agent服务加速器方案",
+          "tag": "算力架构",
+          "url": "https://arxiv.org/abs/2612.15798",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "AI Agent利用303款显示器密钥破解HDCP",
+          "tag": "安全风险",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源工具Superfind支持检索Agent会话记录",
+          "tag": "可观测性",
+          "url": "https://github.com/adammiribyan/superfind",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Stageflow开源多阶段Agent工作流框架",
+          "tag": "工作流",
+          "url": "https://github.com/tejasghutukade/stageflow",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "人机团队协作层设计经验分享",
+          "tag": "人机协作",
+          "url": "https://twitter.com/shannonzshen/status/2131239640510484631",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Proneia编码Agent：仅在模型出错时调用",
+          "tag": "Agent架构",
+          "url": "https://github.com/Inas1234/proneia",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Eve安全演示AI Agent风险实时暴露",
+          "tag": "Agent安全",
+          "url": "https://eve.security/blog/watch-ai-agent-risk-unfold-in-real-time",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "AMD 锐龙 PRO 8000 Refresh 六款商用处理器确认",
+          "tag": "处理器",
+          "url": "https://www.ithome.com/1/041/129.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "七彩虹 X870E 黑火神改款强化内存超频",
+          "tag": "主板",
+          "url": "https://www.ithome.com/1/041/121.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "凌华工业主板支持 Nova Lake S 处理器",
+          "tag": "边缘计算",
+          "url": "https://www.ithome.com/1/041/117.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "惠普新商务本实机搭载 Nova Lake 工程样品",
+          "tag": "PC 终端",
+          "url": "https://www.ithome.com/1/041/114.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华擎推出 3000W 铂金工作站电源",
+          "tag": "电源",
+          "url": "https://www.ithome.com/1/041/109.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "玩家用 RTX 5060 通关第三方移植版 GTA6",
+          "tag": "游戏生态",
+          "url": "https://www.ithome.com/1/041/107.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "撼讯半高 RX 9050 8GB 显卡实物现身",
+          "tag": "显卡",
+          "url": "https://www.ithome.com/1/041/106.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Intel 大缓存游戏芯片 Geekbench 曝光挑战 X3D",
+          "tag": "处理器",
+          "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "节前整机促销 1099 美元起最高省 1800 美元",
+          "tag": "整机渠道",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "凡播必审落地：短剧、AI综艺与家庭入口连锁反应",
+          "tag": "平台治理",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/260941",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
