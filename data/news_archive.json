@@ -12295,6 +12295,314 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-14": {
+      "chip": [
+        {
+          "title": "荣耀Magic9 Pro Max幸运红配色12月16日登场",
+          "tag": "终端芯片",
+          "url": "https://www.ithome.com/1/041/505.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华硕ROG双品牌CES 2027发布会定档1月5日",
+          "tag": "AI终端",
+          "url": "https://www.ithome.com/1/041/496.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "台积电推出厂房主题微型积木员工礼品",
+          "tag": "企业文化",
+          "url": "https://www.ithome.com/1/041/490.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "一加Turbo 7 Pro曝光骁龙8 Gen5与2亿影像",
+          "tag": "终端芯片",
+          "url": "https://www.ithome.com/1/041/486.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AI数据中心需求推动多国电脑价格创十年最大涨幅",
+          "tag": "存储涨价",
+          "url": "https://www.ithome.com/1/041/482.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "微星MPG OLED 322URDY24显示器上市售5799元",
+          "tag": "显示面板",
+          "url": "https://www.ithome.com/1/041/481.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "PureDarwin发布2026.12版本基于苹果开源代码",
+          "tag": "开源系统",
+          "url": "https://www.ithome.com/1/041/476.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "一加Turbo 7 Pro公布多款游戏185Hz适配",
+          "tag": "游戏生态",
+          "url": "https://www.ithome.com/1/041/470.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "恒一纪元长风1号RISC-V内核IPC超25/GHz",
+          "tag": "RISC-V",
+          "url": "https://www.ithome.com/1/041/394.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "荣耀Magic9 Pro Max幸运红官宣12月16日发布",
+          "tag": "终端芯片",
+          "url": "https://www.ithome.com/1/041/390.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "魅族高管回应魅族22未用骁龙8至尊版质疑",
+          "tag": "芯片选型",
+          "url": "https://www.ithome.com/1/041/387.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "ATK电竞鼠标上架搭载PAW3955传感器",
+          "tag": "传感器",
+          "url": "https://www.ithome.com/1/041/385.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "Meta全球大规模宕机波及多平台",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/041/487.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AI存储需求推动电脑价格创十年最大涨幅",
+          "tag": "存储涨价",
+          "url": "https://www.ithome.com/1/041/482.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "七彩虹源Air 14 Pro轻薄本6299元起",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/041/479.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "荣耀发布腕式电子血压计售1274元",
+          "tag": "健康穿戴",
+          "url": "https://www.ithome.com/1/041/469.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "谷歌Antigravity被曝10分钟写入1TB",
+          "tag": "SSD寿命",
+          "url": "https://www.ithome.com/1/041/392.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "魅族高管回应魅族22芯片选型质疑",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/041/387.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开发者自制开源SSD复活索尼经典UMPC",
+          "tag": "开源硬件",
+          "url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华为将在ISSCC披露4096位定制HBM",
+          "tag": "HBM",
+          "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Anthropic调研49万用户：安全诉求居首",
+          "tag": "AI安全",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "商汤异构混推算力性价比达海外3倍",
+          "tag": "算力",
+          "url": "https://www.qbitai.com/2026/12/516849.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI模型21页证明π与e代数独立",
+          "tag": "数学推理",
+          "url": "https://www.qbitai.com/2026/12/516837.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI用全新方法145页证明黎曼猜想",
+          "tag": "数学推理",
+          "url": "https://www.qbitai.com/2026/12/516751.html",
+          "source": "量子位"
+        },
+        {
+          "title": "GPT-6.3 Astra发布：原生音视频与长思考",
+          "tag": "模型发布",
+          "url": "https://www.qbitai.com/2026/12/516739.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Meta旗下Instagram与WhatsApp全球宕机",
+          "tag": "平台治理",
+          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "新论文提出LLM马基雅维利式建议评测框架",
+          "tag": "安全对齐",
+          "url": "https://arxiv.org/abs/2612.02409",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "本地优先个人Agent仅需8GB显存跑Qwen4",
+          "tag": "端侧部署",
+          "url": "https://github.com/simplexai-labs/linger",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agentscm.ai推出CI/CD Agent返工优化工具",
+          "tag": "开发工具",
+          "url": "https://agentscm.ai/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Decepticon发布自主红队渗透测试Agent",
+          "tag": "网络安全",
+          "url": "https://decepticon.red",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "博客呼吁安装Agent技能前先做安全审查",
+          "tag": "供应链安全",
+          "url": "https://blog.herlein.com/post/review-agent-skills-before-installing/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Superglass推出面向Agent的2D/3D架构图工具",
+          "tag": "开发工具",
+          "url": "https://superglass.dev/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Apple Silicon上11.5GB显存跑多Agent循环",
+          "tag": "端侧部署",
+          "url": "https://axxanoidstudios.com/work/sovereign-multi-agent-orchestration-on-apple-silicon",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "基于Tailcat与HTTP/3构建Agent运行框架",
+          "tag": "基础设施",
+          "url": "https://matthewbrown.io/2026/12/13/http3-over-tailcat",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "DevTools追踪痛点梳理：Agent调试需知",
+          "tag": "开发工具",
+          "url": "https://calendar.perfplanet.com/2026/devtools-papercuts/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "生产级AutoResearch多智能体框架与失效模式",
+          "tag": "多智能体",
+          "url": "https://arxiv.org/abs/2609.30541",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "NatureSwarm提出仿生协调大规模Agent系统",
+          "tag": "集群编排",
+          "url": "https://arxiv.org/abs/2612.06455",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "华硕ROG双品牌CES 2027定档1月5日",
+          "tag": "AI PC",
+          "url": "https://www.ithome.com/1/041/496.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "微星双模OLED显示器上市售5799元",
+          "tag": "显示面板",
+          "url": "https://www.ithome.com/1/041/481.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "PureDarwin发布八年来首个新版本",
+          "tag": "开源系统",
+          "url": "https://www.ithome.com/1/041/476.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "腾讯全境封锁2国服今日停运",
+          "tag": "游戏运营",
+          "url": "https://www.ithome.com/1/041/472.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Steam冬季特卖18日开启并同步大奖投票",
+          "tag": "游戏平台",
+          "url": "https://www.ithome.com/1/041/391.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "万志强回应魅族22芯片选型质疑",
+          "tag": "手机芯片",
+          "url": "https://www.ithome.com/1/041/387.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "贾跃亭称FF出售整车业务退出造车",
+          "tag": "智能汽车",
+          "url": "https://www.ithome.com/1/041/361.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果2027年私有云服务器升级M5 Ultra",
+          "tag": "云端算力",
+          "url": "https://www.ithome.com/1/041/354.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "F1 2028年起引入GPU与机器学习",
+          "tag": "高性能计算",
+          "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "百度被曝用6144颗禁售B300训练模型",
+          "tag": "AI芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开发者将Word 1.0完整跑进GPU着色器",
+          "tag": "GPU计算",
+          "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "昆仑万维方汉：中国短剧将成全球第四大视听形态",
+          "tag": "产业趋势",
+          "url": "https://www.qbitai.com/2026/12/516815.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
