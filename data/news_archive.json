@@ -12959,6 +12959,308 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-16": {
+      "chip": [
+        {
+          "title": "英特尔向韩国NPU企业推介半导体设计服务",
+          "tag": "晶圆代工",
+          "url": "https://www.ithome.com/1/042/819.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想moto razr X阔折叠手机定档明年1月7日",
+          "tag": "折叠屏",
+          "url": "https://www.ithome.com/1/042/812.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "特朗普称美国愿向中国出口更多芯片",
+          "tag": "出口管制",
+          "url": "https://www.ithome.com/1/042/804.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星2027款折叠机曝光，Z Flip9确认未被砍",
+          "tag": "折叠屏",
+          "url": "https://www.ithome.com/1/042/761.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "天数智芯完成具身智能模型2万步零中断训练",
+          "tag": "国产GPU",
+          "url": "https://www.ithome.com/1/042/751.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星Galaxy S28或全球统一采用Exynos 2800",
+          "tag": "自研芯片",
+          "url": "https://www.ithome.com/1/042/687.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "高通CEO安蒙将任首届CES Foundry主题演讲嘉宾",
+          "tag": "AI计算",
+          "url": "https://www.ithome.com/1/042/686.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "黄仁勋闭门听证会承认更多婚外情对象",
+          "tag": "公司治理",
+          "url": "https://www.ithome.com/1/042/681.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "特朗普力挺黄仁勋，称其芯片研发领先对手10年",
+          "tag": "AI芯片",
+          "url": "https://www.ithome.com/1/042/675.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "影驰将在华销售同德RTX Spark迷你主机",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/042/672.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达发布读音教学回应国会质询",
+          "tag": "品牌公关",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源工具实现英伟达AMD显卡直连共享显存",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "荣耀OPPO内存公平机制获信通院认证",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/042/816.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想小新元气版发布，标配16GB DDR5",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/042/813.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "铠侠EG8消费级SSD采用PCIe Gen5 QLC",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/042/735.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星S28或全球统一采用Exynos 2800",
+          "tag": "芯片自研",
+          "url": "https://www.ithome.com/1/042/687.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "影驰将在中国大陆销售同德RTX Spark迷你主机",
+          "tag": "AI算力",
+          "url": "https://www.ithome.com/1/042/672.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "2026年CXL内存扩展落地进展盘点",
+          "tag": "内存互连",
+          "url": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "谷歌Antigravity被曝3.5小时写入287GB磨损SSD",
+          "tag": "AI工具",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Solidigm推出240层PLC 3D NAND，单颗2.5Tb",
+          "tag": "闪存技术",
+          "url": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "OpenAI安全审计商Goodfire融资2亿美元估值21亿",
+          "tag": "AI安全",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "正行创新开源Lento 1.0，真机闭环决策快12.5倍",
+          "tag": "开源",
+          "url": "https://www.qbitai.com/2026/12/517336.html",
+          "source": "量子位"
+        },
+        {
+          "title": "清华北大等联合发布参数化三维资产生成评测榜单",
+          "tag": "评测基准",
+          "url": "https://www.qbitai.com/2026/12/517293.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "开源多智能体编排框架Mash登陆GitHub",
+          "tag": "开源框架",
+          "url": "https://github.com/diffen/mash-harness",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Rust编写的开源CLI编码Agent兼容Ollama",
+          "tag": "开源Agent",
+          "url": "https://github.com/Hash-7777/HashGentic-CLI",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Teleon推出CI内Agent红队测试并阻断构建",
+          "tag": "Agent安全",
+          "url": "https://teleon.ai",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "GitHub称Copilot Fusion可降低编码Agent能耗",
+          "tag": "能效优化",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Anthropic研究：多用户多Agent团队协作性能下滑",
+          "tag": "多Agent研究",
+          "url": "https://alignment.anthropic.com/2026/worse-together/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Claude发文主张别让基础设施拖慢Agent开发",
+          "tag": "开发平台",
+          "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "安全实验室Irregular融资2亿美元押注Agent风险",
+          "tag": "Agent安全",
+          "url": "https://en.globes.co.il/en/article-security-lab-irregular-linked-to-rogue-agent-breaches-raises-200m-1001567541",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者公开表态拒绝与AI Agent互动",
+          "tag": "用户接受度",
+          "url": "https://www.coryd.dev/posts/2026/i-will-never-engage-with-your-ai-agent",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "AXM推出统一CLI管理Agent技能与扩展",
+          "tag": "Agent工具链",
+          "url": "https://axm.sh/blog/introducing-axm",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "保险顾问须知：保险代理人破产风险",
+          "tag": "非相关",
+          "url": "https://www.fa-mag.com/news/what-every-advisor-and-insurance-agent-needs-to-know--about-insurance-insolvency-89506.html",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源AgentPot蜜罐项目上线，用于诱捕AI代理",
+          "tag": "开源",
+          "url": "https://github.com/ndom91/AgentPot",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agno发布企业主动式Agent搭建指南",
+          "tag": "企业Agent",
+          "url": "https://www.agno.com/blog/how-to-build-a-proactive-agent-for-your-company",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "英特尔向韩国NPU企业推介芯片设计服务",
+          "tag": "芯片代工",
+          "url": "https://www.ithome.com/1/042/819.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想小新14/15元气版发布，5299元起",
+          "tag": "AI PC",
+          "url": "https://www.ithome.com/1/042/813.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "欧洲批准2.6亿欧元发展自主载人航天",
+          "tag": "航天",
+          "url": "https://www.ithome.com/1/042/805.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "宇树科技回应35亿元闲置资金理财争议",
+          "tag": "资本运作",
+          "url": "https://www.ithome.com/1/042/776.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星2027款折叠机曝光，Z Flip9未砍",
+          "tag": "折叠屏",
+          "url": "https://www.ithome.com/1/042/761.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "天数智芯完成具身智能2万步零中断训练",
+          "tag": "国产GPU",
+          "url": "https://www.ithome.com/1/042/751.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "CDPR称谈巫师4登陆Switch 2为时尚早",
+          "tag": "游戏主机",
+          "url": "https://www.ithome.com/1/042/723.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星S28或全球统一搭载Exynos 2800",
+          "tag": "手机SoC",
+          "url": "https://www.ithome.com/1/042/687.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "影驰将在国内销售同德RTX Spark迷你主机",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/042/672.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Superheat推AI服务器废热制热水原型机",
+          "tag": "散热利用",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达借国会质询发布读音教学",
+          "tag": "品牌公关",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源工具实现英伟达与AMD显存直连共享",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "可灵发布Preview模型，45秒一镜到底打斗达SOTA",
+          "tag": "模型能力",
+          "url": "https://www.qbitai.com/2026/12/517263.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
