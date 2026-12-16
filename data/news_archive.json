@@ -13261,6 +13261,350 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-17": {
+      "chip": [
+        {
+          "title": "海光发布2900亿晶体管AI加速器",
+          "tag": "AI芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "加州追回价值2亿美元被盗英伟达芯片",
+          "tag": "供应链安全",
+          "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达Shield 2配置在开源代码中泄露",
+          "tag": "终端芯片",
+          "url": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源OS GCPU让AI代理在GPU内运行",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "苹果85亿美元采购美光美国产LPDDR5X",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/043/155.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Mouse发布G TUNE W5轻薄游戏本",
+          "tag": "PC终端",
+          "url": "https://www.ithome.com/1/043/153.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星暂缓Galaxy AI Premium付费订阅",
+          "tag": "AI商业化",
+          "url": "https://www.ithome.com/1/043/144.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光开发2-2-2-2结构HBM样品",
+          "tag": "先进封装",
+          "url": "https://www.ithome.com/1/043/142.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长鑫存储26亿港元认购中兴新H股",
+          "tag": "资本运作",
+          "url": "https://www.ithome.com/1/043/141.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SK海力士拟31亿美元建日本封装厂",
+          "tag": "先进封装",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "广汽埃安Ray7上市，华为智擎全栈赋能",
+          "tag": "汽车芯片",
+          "url": "https://www.ithome.com/1/043/139.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Voyage AI发布ilogs无损压缩模型",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/043/137.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "苹果85亿美元采购美光美国产LPDDR5X内存",
+          "tag": "供应链",
+          "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Pironman 5 Ultra机箱发布：树莓派5变迷你NAS",
+          "tag": "边缘存储",
+          "url": "https://www.ithome.com/1/043/181.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "飞牛EVO6 PRO六盘位NAS发布，双平台可选",
+          "tag": "NAS存储",
+          "url": "https://www.ithome.com/1/043/167.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Superheat推出月租799美元热水器，内置双RTX 4090",
+          "tag": "算力租赁",
+          "url": "https://www.ithome.com/1/043/164.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "微软停用Calendar、People、Files三款365伴侣应用",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/043/161.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "鸿蒙安卓模拟器Ohdroid上架华为应用市场",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/043/156.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果与美光扩大合作：85亿美元采购美国产LPDDR5X",
+          "tag": "供应链",
+          "url": "https://www.ithome.com/1/043/155.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光5X00企业级SSD曝固件漏洞，7.5年后降速至1MB/s",
+          "tag": "存储安全",
+          "url": "https://www.ithome.com/1/043/154.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "服务器DDR5现货价较高点跌近四成，消费级仍高企",
+          "tag": "内存价格",
+          "url": "https://www.ithome.com/1/043/151.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光开发2-2-2-2结构HBM样品，混合键合折中方案",
+          "tag": "先进封装",
+          "url": "https://www.ithome.com/1/043/142.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长鑫存储26亿港元入股中兴通讯，投向算力研发",
+          "tag": "存储投资",
+          "url": "https://www.ithome.com/1/043/141.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SK海力士拟投31亿美元建日本封装厂",
+          "tag": "先进封装",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "OpenAI Skydive发布即遭逆向，GitHub获6.3k星",
+          "tag": "模型逆向",
+          "url": "https://www.qbitai.com/2026/12/517519.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI自研芯片推理性能超英伟达，GPT参与研发",
+          "tag": "自研芯片",
+          "url": "https://www.qbitai.com/2026/12/517511.html",
+          "source": "量子位"
+        },
+        {
+          "title": "FaceMind钱金阳：大模型Scaling转向计算深度",
+          "tag": "算力分配",
+          "url": "https://www.qbitai.com/2026/12/517503.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "开源本地个人Agent Arden登陆Mac",
+          "tag": "开源",
+          "url": "https://github.com/arden-hq/arden",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Tracy：录屏加标注向AI Agent下指令",
+          "tag": "多模态交互",
+          "url": "https://heytracy.dev/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "PolyAct开源并行多任务编码Agent",
+          "tag": "编码Agent",
+          "url": "https://github.com/ringlochid/polyact-cli",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Screenleap让人类接管Agent无头浏览器",
+          "tag": "浏览器Agent",
+          "url": "https://github.com/Screenleap/screenleap-agent",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "AI Agent取得大学学位引发教育界反思",
+          "tag": "教育治理",
+          "url": "https://forta.com/blog/an-ai-agent-earned-a-college-degree-the-university-missed-the-point",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Meta发布Muse Ember 1.1模型",
+          "tag": "模型发布",
+          "url": "https://dev.meta.ai/models/muse-ember",
+          "source": "Hacker News"
+        },
+        {
+          "title": "HubSpot提出Agent能力安全分层架构",
+          "tag": "Agent安全",
+          "url": "https://hubspot.engineering/blog/a-layer-cake-approach-to-securing-agent-capabilities/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Copilot Agent默认走shell致审查被绕过",
+          "tag": "平台治理",
+          "url": "https://github.com/microsoft/vscode/issues/353891",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "LivenDB把Agent记忆做成数据库命令",
+          "tag": "Agent记忆",
+          "url": "https://www.livendb.tech/blog/agent-memory-in-liven",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "AI Agent授权渗透测试十余家零售店",
+          "tag": "安全测试",
+          "url": "https://www.lupovis.io/blog/ai-agent-authorised-pentest-retail-shops",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "AI Agent 循环中的上下文熵与遗忘策略",
+          "tag": "上下文治理",
+          "url": "https://www.digetiers.com/en/insights/blog/helpful-forgetting-ai-agents-context",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源工具 dssh 解决长时 Agent 会话断连问题",
+          "tag": "开源工具",
+          "url": "https://github.com/tasn/dssh",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "谷歌10亿美元和解FTC儿童AI隐私案",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/043/192.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SpaceX联手博通自研AI芯片，计划2028投产",
+          "tag": "自研芯片",
+          "url": "https://www.ithome.com/1/043/190.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想Legion 7n首搭英伟达RTX Spark芯片",
+          "tag": "AI PC",
+          "url": "https://www.ithome.com/1/043/189.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Steam客户端更新引入后量子加密与离线优化",
+          "tag": "后量子安全",
+          "url": "https://www.ithome.com/1/043/185.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Intel Nova Lake旗舰多核性能领先上代10%",
+          "tag": "CPU架构",
+          "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "海光发布2900亿晶体管AI加速器，性能达GB300七成",
+          "tag": "AI芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "加州追回价值2亿美元被盗英伟达芯片拖车",
+          "tag": "供应链安全",
+          "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "AMD新驱动支持微软DXCGC机器学习编译器",
+          "tag": "GPU生态",
+          "url": "https://www.ithome.com/1/043/182.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达Shield 2现身开源代码，运行Android 16",
+          "tag": "终端设备",
+          "url": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "飞牛EVO6 PRO六盘位NAS双平台可选",
+          "tag": "存储硬件",
+          "url": "https://www.ithome.com/1/043/167.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Superheat推月租799美元热水器，内置双RTX 4090",
+          "tag": "液冷散热",
+          "url": "https://www.ithome.com/1/043/164.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源OS GCPU让AI代理直接跑在GPU显存内",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "11月真人短剧投放与抖音端创新低，红果逆势攀新高",
+          "tag": "平台格局",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261083",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "中国微短剧出海规模领跑，业态焕新再进阶",
+          "tag": "出海",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261086",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "红果试推付费免广告，1.9元一天",
+          "tag": "商业化",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261073",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "李连杰用上Seedance 2.6，AI视频生成进入明星示范阶段",
+          "tag": "AI视频生成",
+          "url": "https://www.qbitai.com/2026/12/517567.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
