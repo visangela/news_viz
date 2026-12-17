@@ -13605,6 +13605,296 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-18": {
+      "chip": [
+        {
+          "title": "美商务部长称走私英伟达芯片经戴尔超微流向中国",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美光纽约州投250亿美元建HBM先进封装基地",
+          "tag": "先进封装",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "联想Legion游戏本或首发英伟达RTX Spark",
+          "tag": "终端芯片",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "鸿海子公司近百颗英伟达B200芯片失窃",
+          "tag": "供应链安全",
+          "url": "https://www.ithome.com/1/043/784.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "免费工具为PC视频带来GPU增强与10倍插帧",
+          "tag": "GPU应用",
+          "url": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "鸿海解雇盗取英伟达B200 GPU的子公司员工",
+          "tag": "供应链安全",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "国家能源局预计2030年算力用电达8000亿千瓦时",
+          "tag": "算力电力",
+          "url": "https://www.ithome.com/1/043/771.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光250亿美元建美国首个HBM先进封装基地",
+          "tag": "先进封装",
+          "url": "https://www.ithome.com/1/043/770.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光6亿美元牵手Wolfspeed开发300mm碳化硅",
+          "tag": "散热材料",
+          "url": "https://www.ithome.com/1/043/768.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星Galaxy S26国行推送One UI 9.0",
+          "tag": "终端系统",
+          "url": "https://www.ithome.com/1/043/747.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "荣耀X10 Note平板支持一键关弹窗",
+          "tag": "终端产品",
+          "url": "https://www.ithome.com/1/043/736.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "外媒称中方媒体报特朗普或放宽芯片出口",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "日本消费级外置SSD价格最高降60%",
+          "tag": "存储价格",
+          "url": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美光250亿美元在纽约建HBM封装基地",
+          "tag": "先进封装",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "微星2TB PCIe 5.0 SSD降至279美元",
+          "tag": "存储价格",
+          "url": "https://www.tomshardware.com/pc-components/ssds/grab-a-2tb-ssd-from-msi-for-14-cents-per-gb-right-now-saving-usd160-a-budget-friendly-upgrade-for-your-gaming-pc-is-the-cheapest-gen-5-drive-on-sale-right-now-down-to-usd279-99",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "PHP五大版本同步修复15个安全漏洞",
+          "tag": "安全漏洞",
+          "url": "https://www.ithome.com/1/043/786.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "国家图书馆联合发布古籍数字资源1.3万部",
+          "tag": "数字资源",
+          "url": "https://www.ithome.com/1/043/778.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光250亿美元建美国首个HBM封装基地",
+          "tag": "先进封装",
+          "url": "https://www.ithome.com/1/043/770.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光6亿美元牵手Wolfspeed开发碳化硅",
+          "tag": "散热材料",
+          "url": "https://www.ithome.com/1/043/768.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Epic限时免费领取恐怖游戏亡灵信使",
+          "tag": "平台运营",
+          "url": "https://www.ithome.com/1/043/750.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔Nova Lake曝光144MB大容量L3缓存",
+          "tag": "缓存技术",
+          "url": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华为Mate80 Pro Max风驰版国补后5501元",
+          "tag": "终端补贴",
+          "url": "https://www.ithome.com/1/043/723.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "研华发布海光C86国产化工业ITX主板",
+          "tag": "国产化",
+          "url": "https://www.ithome.com/1/043/719.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AI挤占产能，新手机或超5000万部用回收存储芯片",
+          "tag": "存储供应",
+          "url": "https://www.ithome.com/1/043/715.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Mistral推两款开源小模型对标中国开源阵营",
+          "tag": "开源模型",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Claude上线语音触发任务与实时翻译功能",
+          "tag": "语音交互",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "DeepSeek开源昇腾推理代码，国产模型反哺国产芯片",
+          "tag": "国产算力",
+          "url": "https://www.qbitai.com/2026/12/517805.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI Skydive冲击具身智能，宇树成关键变量",
+          "tag": "具身智能",
+          "url": "https://www.qbitai.com/2026/12/517765.html",
+          "source": "量子位"
+        },
+        {
+          "title": "前研究员指OpenAI与Anthropic为竞争放松安全标准",
+          "tag": "安全治理",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Impulse Labs发布ML工程Agent，登顶OpenAI MLE-bench",
+          "tag": "Agent",
+          "url": "https://www.impulselabs.ai/",
+          "source": "Hacker News"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "美商务部长称英伟达芯片经戴尔超微走私中国",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "前三星员工因泄露长鑫信息获刑八年",
+          "tag": "存储芯片",
+          "url": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "PHP 五大分支同步更新修复 15 个漏洞",
+          "tag": "安全漏洞",
+          "url": "https://www.ithome.com/1/043/786.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想 Legion 或将首发英伟达 RTX Spark 游戏本",
+          "tag": "游戏硬件",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "鸿海子公司近百颗英伟达 B200 芯片失窃",
+          "tag": "供应链安全",
+          "url": "https://www.ithome.com/1/043/784.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "免费工具为 PC 视频带来 GPU 增强与 10 倍插帧",
+          "tag": "AI 视频",
+          "url": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "鸿海因盗窃英伟达 B200 GPU 解雇子公司员工",
+          "tag": "供应链安全",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "AceMagic Retro X5 2026 迷你主机评测",
+          "tag": "迷你主机",
+          "url": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Epic 限时免费领取心理恐怖游戏亡灵信使",
+          "tag": "游戏平台",
+          "url": "https://www.ithome.com/1/043/750.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华硕发布 RX 9060 XT LP 显卡坞售 1199 欧元",
+          "tag": "外置显卡",
+          "url": "https://www.ithome.com/1/043/745.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "80美元医疗影像GPU被改装成游戏显卡",
+          "tag": "GPU改装",
+          "url": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "VirtualBox原开发团队几乎全部离开",
+          "tag": "开源",
+          "url": "https://www.ithome.com/1/043/740.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "海外短剧20亿用户待挖掘，AI短剧出海成焦点",
+          "tag": "出海",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261137",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "Seedance 2.6发布，3.0版本明年推出",
+          "tag": "模型迭代",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261132",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "央视曝光AI短剧培训乱象：几百元学成月入过万",
+          "tag": "平台治理",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261118",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "腾讯混元发布Hy Image3.5，强化专业创作流程",
+          "tag": "图像生成",
+          "url": "https://www.qbitai.com/2026/12/517675.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
