@@ -13895,6 +13895,320 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-19": {
+      "chip": [
+        {
+          "title": "英伟达董事会就黄仁勋辞职事件向国会作证",
+          "tag": "公司治理",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "AMD 22核Medusa Point APU曝光，配Radeon 960M",
+          "tag": "处理器",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达RTX 3070 Ti限时复产，售价高于RTX 5060",
+          "tag": "显卡供应",
+          "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "德州研究：闭环液冷可将数据中心水耗降至近零",
+          "tag": "数据中心散热",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "地平线星空6P舱驾融合芯片量产，首搭奇瑞风云T9L",
+          "tag": "舱驾融合",
+          "url": "https://www.ithome.com/1/044/338.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达改卖为租，每GPU小时5美元防芯片走私",
+          "tag": "商业模式",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华为要求客户自备HBM，国产HBM3e产能仅80万颗",
+          "tag": "HBM存储",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "新奔驰S级上市，搭载Momenta R7与英伟达Orin",
+          "tag": "智能驾驶",
+          "url": "https://www.ithome.com/1/044/309.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Mistral 5 Flash借英伟达助力冲击海外开源第一",
+          "tag": "开源模型",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美参议院传唤英伟达董事与总法律顾问作证",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源工具用小模型压缩AI日志1.4倍",
+          "tag": "开源模型",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "高通确认全球裁员，中国区或涉7%员工",
+          "tag": "公司裁员",
+          "url": "https://www.ithome.com/1/044/262.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "超微推出20PB全闪存服务器，4U机箱塞160块SSD",
+          "tag": "全闪存储",
+          "url": "https://www.ithome.com/1/044/333.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华为要求客户自带HBM内存，国产HBM3e产能受限",
+          "tag": "HBM供应",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "中国AI大厂寻求削减长期存储采购承诺",
+          "tag": "存储需求",
+          "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美光2027年HBM产能售罄，合同价格将显著上涨",
+          "tag": "HBM财报",
+          "url": "https://www.ithome.com/1/044/252.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "伯克利推出FreeToken，8GB显卡可跑350亿参数模型",
+          "tag": "AI推理",
+          "url": "https://www.ithome.com/1/044/304.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Hardkernel推出ODROID-R1单板机，搭载瑞昱RTD1501",
+          "tag": "边缘计算",
+          "url": "https://www.ithome.com/1/044/335.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想异能者Mini 800平板上架，配UFS 4.0存储",
+          "tag": "移动存储",
+          "url": "https://www.ithome.com/1/044/313.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Linux Mint 27发布，LTS支持至2031年",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/044/327.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达GeForce NOW将于2027H1支持HDR10+ GAMING",
+          "tag": "云游戏",
+          "url": "https://www.ithome.com/1/044/260.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "微软用Rust重写Sysmon 15.3，Sysinternals组件迁移中",
+          "tag": "系统安全",
+          "url": "https://www.ithome.com/1/044/254.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Counterpoint预测三星2026重夺DRAM市占第一",
+          "tag": "市场份额",
+          "url": "https://www.ithome.com/1/044/249.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "iBuyPower游戏主机降价450美元促销",
+          "tag": "消费存储",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd450-on-a-1440p-gaming-pc-from-ibuypower-with-an-rtx-5060-ti-16gb-and-7800x3d-starting-from-usd1-849-99-savings-on-duo-of-pre-built-rigs-with-16gb-or-32gb-ddr5-and-a-1tb-ssd",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "OpenAI为ChatGPT上线实时视频对话功能",
+          "tag": "多模态",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "agent": [
+        {
+          "title": "OpenAI发布AI研究人类监督度量框架",
+          "tag": "平台治理",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "编码智能体Oh-My-Pi团队Stencil并入fal",
+          "tag": "并购",
+          "url": "https://stencil.so/blog/joining-fal",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "battle.training上线AI智能体坦克控制器",
+          "tag": "赛事",
+          "url": "https://battle.training/bots/costy-lodestar",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent-Shell发布1.0版本",
+          "tag": "开源",
+          "url": "https://xenodium.com/agent-shell-1-0",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent Arena发布论文与评测数据集",
+          "tag": "评测基准",
+          "url": "https://arena.ai/blog/agent-arena-paper",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "MotherDuck用DuckDB为智能体构建检索",
+          "tag": "检索增强",
+          "url": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Claude顾问跨三运行时三系统运行一月实录",
+          "tag": "工程实践",
+          "url": "https://www.provos.org/p/one-month-running-a-claude-adviser/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Horoscode从编码智能体会话识别开发者类型",
+          "tag": "开源",
+          "url": "https://github.com/praxosAi/horoscode",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent of Empires推出软件工厂插件Desks",
+          "tag": "开源",
+          "url": "https://github.com/agent-of-empires/plugin-desks",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Floo围绕智能体循环构建云计算机",
+          "tag": "智能体基础设施",
+          "url": "https://getfloo.com/blog/why-we-built-a-cloud-computer-around-the-agent-loop",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源Windows电脑Agent Kitewake发布0.6.3",
+          "tag": "开源Agent",
+          "url": "https://github.com/Aafimalek/kitewake/releases/tag/desktop-v0.6.3",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "HN出现面向Agent的公共消息板实验项目",
+          "tag": "Agent协作",
+          "url": "https://board-fc463f7a18.amazonlightsail.com/",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "英伟达董事会在黄仁勋辞职次日接触特朗普政府",
+          "tag": "公司治理",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "谷歌发布Gemini Helium模型，编程速度最高提升2倍",
+          "tag": "大模型",
+          "url": "https://www.ithome.com/1/044/345.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AMD 22核Medusa Point APU曝光，配Radeon 960M核显",
+          "tag": "处理器",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "耕升在中国限量复售RTX 3070 Ti，售价高于RTX 5060",
+          "tag": "显卡",
+          "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "B站基于华为昇腾NPU完成IndexTTS 2.5原生训练",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/044/341.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AMD Strix Halo持续获设计订单，但算力仍落后对手",
+          "tag": "AI PC",
+          "url": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "宏碁Predator Atlas 8评测：Arc G3 Extreme掌机最便宜选择",
+          "tag": "掌机",
+          "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Hardkernel推出ODROID-R1单板机，搭载瑞昱RTD1501",
+          "tag": "单板计算机",
+          "url": "https://www.ithome.com/1/044/335.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "超微推出4U全闪服务器，单机最高20PB原始容量",
+          "tag": "存储",
+          "url": "https://www.ithome.com/1/044/333.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Linux Mint 27正式发布，安全更新支持至2031年",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/044/327.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达改售为租，按每GPU小时5美元收费",
+          "tag": "商业模式",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "TCL年Token消耗超14万亿，首发AI设计面板",
+          "tag": "AI制造",
+          "url": "https://www.ithome.com/1/044/322.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "11月AI剧漫剧41亿剧王诞生，行业天花板抬升",
+          "tag": "爆款数据",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261175",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
