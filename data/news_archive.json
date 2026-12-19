@@ -14209,6 +14209,302 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-20": {
+      "chip": [
+        {
+          "title": "英伟达新规要求AI云追踪GPU租户身份",
+          "tag": "平台治理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "特斯拉Terafab芯片厂成本暴涨167%至80亿美元",
+          "tag": "晶圆制造",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "神舟战神T10上新i7+RTX5070Ti配置",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/044/628.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "北京人形发布天轶3.0轮式机器人",
+          "tag": "扶持",
+          "url": "https://www.ithome.com/1/044/595.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源工具让AMD与Intel平台支持多线程PhysX",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源工具修复英伟达笔记本GPU锁频故障",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "月之暗面首款Flash模型Kimi K3.2曝光",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/044/543.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "内存短缺迫使新游戏PC配翻新内存",
+          "tag": "内存短缺",
+          "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "神舟战神T10新配置10999元",
+          "tag": "整机配置",
+          "url": "https://www.ithome.com/1/044/628.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "鸿蒙适配游戏超3.6万款",
+          "tag": "平台生态",
+          "url": "https://www.ithome.com/1/044/617.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Anthropic开源AI编程语言Rattle",
+          "tag": "开源",
+          "url": "https://www.ithome.com/1/044/616.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "先马平头哥M2 MAX机箱189元",
+          "tag": "机箱",
+          "url": "https://www.ithome.com/1/044/614.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "NZXT保修换机竟用二手内存SSD",
+          "tag": "售后供应链",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "联想百应AI主机D50售2999元",
+          "tag": "AI主机",
+          "url": "https://www.ithome.com/1/044/610.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "利民M16 BLACK机箱首发179元",
+          "tag": "机箱",
+          "url": "https://www.ithome.com/1/044/608.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "PBS追回50TB七十年电视档案",
+          "tag": "云存储",
+          "url": "https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "自助仓储改建347个微型AI数据中心",
+          "tag": "数据中心",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "央视揭秘开盒黑产：涉案信息超6亿组",
+          "tag": "数据安全",
+          "url": "https://www.ithome.com/1/044/564.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "神舟战神S8游戏本回归，8399元配RTX4060",
+          "tag": "消费电子",
+          "url": "https://www.ithome.com/1/044/549.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "GPT-6.3 Astra学会听声修车，多模态感知再进一步",
+          "tag": "多模态",
+          "url": "https://www.qbitai.com/2026/12/518009.html",
+          "source": "量子位"
+        },
+        {
+          "title": "谷歌发布新一代Gemini，主打并行开发编程成本降30%",
+          "tag": "模型发布",
+          "url": "https://www.qbitai.com/2026/12/517989.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Anthropic呼吁放缓AI节奏，华尔街却押注万亿营收",
+          "tag": "产业博弈",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "agent": [
+        {
+          "title": "谷歌开源代码图谱工具削减编码Agent Token消耗",
+          "tag": "开源",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Tasklings：把成功的终端Agent会话固化为可复用任务",
+          "tag": "开源",
+          "url": "https://github.com/sshah03/tasklings",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "谁来决定编码Agent何时算完成",
+          "tag": "评测",
+          "url": "https://oldmanrahul.com/2026/12/18/who-decides-your-agent-is-done/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "零依赖Python验证器覆盖MCP与欧盟CRA合规",
+          "tag": "合规",
+          "url": "https://github.com/David-Porto-Baraldes/Viveka_Web",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Weeknights：面向Agent的食谱与膳食规划工具",
+          "tag": "垂直应用",
+          "url": "https://weeknights.org/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent支付协议AP2 v0.2发布Rust实现",
+          "tag": "支付协议",
+          "url": "https://emillindfors.github.io/a2a-rs/news/ap2-v0-2/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "谷歌推出Gemini Agent，强化应用端Agent能力",
+          "tag": "产品发布",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agentcheck：免费检测网站是否对AI Agent可读",
+          "tag": "工具",
+          "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "IBM编码Agent在多模态SWE-Bench上的表现评测",
+          "tag": "评测",
+          "url": "https://www.vals.ai/research/ibm-bob-swebench-multimodal",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "简单FTS5工具Agent登顶LongMemEval-v2",
+          "tag": "记忆",
+          "url": "https://andrewcyuan.com/blog/p/traveller",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Thinking Machines发布TinkerBench评测Agent微调能力",
+          "tag": "评测基准",
+          "url": "https://thinkingmachines.ai/news/tinkerbench/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "SansHead推出无界面客服台，由AI Agent代跑",
+          "tag": "客服Agent",
+          "url": "https://sanshead.com/",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "内存短缺迫使整机新机改用翻新内存",
+          "tag": "内存供应",
+          "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达新规要求云商追踪GPU租户身份",
+          "tag": "平台治理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "神舟战神T10新增RTX 5070Ti配置售10999元",
+          "tag": "游戏本",
+          "url": "https://www.ithome.com/1/044/628.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "玩家把游戏PC塞进空调外机降温30度",
+          "tag": "散热方案",
+          "url": "https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "联想百应AI主机D50发布售价2999元",
+          "tag": "AI PC",
+          "url": "https://www.ithome.com/1/044/610.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "北京人形发布天轶3.0轮式人形机器人",
+          "tag": "扶持",
+          "url": "https://www.ithome.com/1/044/595.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源工具为AMD与Intel平台解锁多线程PhysX",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源工具修复英伟达笔记本GPU锁频故障",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "OpenDingo实测42%网站拒绝Cookie后仍追踪",
+          "tag": "数据合规",
+          "url": "https://www.ithome.com/1/044/567.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "神舟战神S8重上架RTX 4060版本售8399元",
+          "tag": "游戏本",
+          "url": "https://www.ithome.com/1/044/549.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "韩国全民AI上线三天日均用户超200万，GPU补贴按数据分配",
+          "tag": "扶持",
+          "url": "https://www.ithome.com/1/044/536.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Valve开发者更新Vulkan驱动，为15年前AMD老卡优化显存",
+          "tag": "开源驱动",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "微短剧周报：12月12日至18日行业动态速览",
+          "tag": "行业周报",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261176",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
