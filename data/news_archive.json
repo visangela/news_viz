@@ -14505,6 +14505,332 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-21": {
+      "chip": [
+        {
+          "title": "美制裁三家英伟达系日本AI企业",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达回击Anthropic限制AI研究",
+          "tag": "开源生态",
+          "url": "https://www.ithome.com/1/044/836.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "北京人形平台实现机器人造机器人",
+          "tag": "智能制造",
+          "url": "https://www.ithome.com/1/044/835.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "李斌称芯片涨价数倍仍感谢供货",
+          "tag": "供应链",
+          "url": "https://www.ithome.com/1/044/829.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "LG击败博通获Meta视频ASIC订单",
+          "tag": "定制芯片",
+          "url": "https://www.ithome.com/1/044/828.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华硕押注物理AI将推人形机器人",
+          "tag": "具身智能",
+          "url": "https://www.ithome.com/1/044/824.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AMD单颗192GB芯片跑7630亿参数模型",
+          "tag": "端侧推理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "银昕推4口USB-C 10Gbps扩展卡",
+          "tag": "接口芯片",
+          "url": "https://www.ithome.com/1/044/819.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星测试手表Micro LED欲替代OLED",
+          "tag": "新型显示",
+          "url": "https://www.ithome.com/1/044/815.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "OpenAI融资条件收紧贷款期限缩至3年",
+          "tag": "AI资本开支",
+          "url": "https://www.ithome.com/1/044/808.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "水月雨发布PILL 2耳夹耳机，299元起搭载新SOC",
+          "tag": "消费电子",
+          "url": "https://www.ithome.com/1/044/784.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SK海力士称DRAM与NAND现货价下跌但合约价未变",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/044/779.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "研究团队推出去矩阵乘法低功耗LLM",
+          "tag": "AI推理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "台电N35迷你主机配双M.2插槽",
+          "tag": "迷你主机",
+          "url": "https://www.ithome.com/1/044/839.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华擎B760主板保留DDR4并支持PCIe 5.0",
+          "tag": "主板",
+          "url": "https://www.ithome.com/1/044/832.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "神舟二十四乘组在轨满月朱杨柱破200天",
+          "tag": "航天",
+          "url": "https://www.ithome.com/1/044/831.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AMD单颗192GB芯片跑7630亿参数模型",
+          "tag": "AI推理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "三星测试智能手表Micro LED样品",
+          "tag": "显示面板",
+          "url": "https://www.ithome.com/1/044/815.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想小新14/15元气版开售5299元起",
+          "tag": "笔记本",
+          "url": "https://www.ithome.com/1/044/813.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "任天堂专利用神经网络无损压缩游戏数据",
+          "tag": "数据压缩",
+          "url": "https://www.ithome.com/1/044/781.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "DRAM与NAND现货价连跌SK海力士称合约价未变",
+          "tag": "存储价格",
+          "url": "https://www.ithome.com/1/044/779.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光毛利率飙至86.7%且2027年已售罄",
+          "tag": "财报",
+          "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "AI攻防测试翻车：顶级模型被俄罗斯方块带偏",
+          "tag": "模型评测",
+          "url": "https://www.qbitai.com/2026/12/518072.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI早期投资方预警：2027年AI将10倍加速",
+          "tag": "行业趋势",
+          "url": "https://www.qbitai.com/2026/12/518024.html",
+          "source": "量子位"
+        },
+        {
+          "title": "紫东太初展示多模态大模型AI4S新实践",
+          "tag": "AI4S",
+          "url": "https://www.qbitai.com/2026/12/518027.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Anthropic限制外部用Claude做预训练研究",
+          "tag": "平台治理",
+          "url": "https://www.qbitai.com/2026/12/518018.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Anthropic限研争议：安全还是削弱对手",
+          "tag": "平台治理",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "agent": [
+        {
+          "title": "开源示波器固件接入Agent远程操控",
+          "tag": "硬件Agent",
+          "url": "https://blog.herlein.com/post/zoyi-zt703s-openosc-firmware/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Visualize技能把一句话变成可视化讲解",
+          "tag": "Agent技能",
+          "url": "https://github.com/Aaryan1524/Visualize",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "英伟达开源电脑操作Agent项目NOCA",
+          "tag": "开源Agent",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent-guard离线审计Agent密钥泄露",
+          "tag": "Agent安全",
+          "url": "https://github.com/LostBee/agent-guard",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "边境巡逻员承认枪击时女子或正驾车离开",
+          "tag": "非产业资讯",
+          "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Prune为多Agent系统提供消融测试",
+          "tag": "Agent评测",
+          "url": "https://prune-agents.vercel.app/case-studies",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Eggshell用缓存失效思路重构Agent记忆",
+          "tag": "Agent记忆",
+          "url": "https://github.com/momonpya/eggshell",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Memoria打造Git原生的Agent第二大脑",
+          "tag": "知识图谱",
+          "url": "https://news.ycombinator.com/item?id=50976393",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "GoalCup发起一句话Agent一周挑战赛",
+          "tag": "赛事",
+          "url": "https://agentcommunity.org/goalcup",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "8hats发布14天Agent会话本地审计",
+          "tag": "Agent审计",
+          "url": "https://8hats.ai/checkup",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "X平台写作Agent技能包开源",
+          "tag": "开源",
+          "url": "https://github.com/raza001/x-agent-skill",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "刘壮开源论文写作Agent心得库",
+          "tag": "开源",
+          "url": "https://www.qbitai.com/2026/12/518022.html",
+          "source": "量子位"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "美国将三家英伟达系日本AI公司列入实体清单",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Meshy 7.5 AI 3D建模工具限时七折",
+          "tag": "AI创作",
+          "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英特尔支持的开源AV2编码器开放测试",
+          "tag": "开源编码",
+          "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "台电推N35迷你主机，搭锐龙5 3501U",
+          "tag": "迷你主机",
+          "url": "https://www.ithome.com/1/044/839.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达回应Anthropic限制AI研究：令人困惑",
+          "tag": "开源争议",
+          "url": "https://www.ithome.com/1/044/836.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源工具Stuttometer实时定位游戏卡顿成因",
+          "tag": "开源工具",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "北京人形中试平台实现机器人造机器人",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/044/835.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "LG击败博通获Meta视频转码ASIC订单",
+          "tag": "ASIC定制",
+          "url": "https://www.ithome.com/1/044/828.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "印度拟要求平台对未成年人关闭推荐算法",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/044/825.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华硕称物理AI是下一波，将推人形机器人",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/044/824.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "微星毁灭博士版RTX 5070美国上市，溢价仅10美元",
+          "tag": "显卡",
+          "url": "https://www.tomshardware.com/pc-components/gpus/msis-doctor-doom-rtx-5070-hits-the-u-s-at-usd939-99-just-usd10-more-than-the-standard-ventus-2x-oc-with-a-12-cm-doom-figure-included",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "AMD解释RX 7000固件更新：涉近40个漏洞",
+          "tag": "安全漏洞",
+          "url": "https://www.ithome.com/1/044/822.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "短剧抢走长剧流量后，下一仗是争夺广告主",
+          "tag": "商业化",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261197",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
