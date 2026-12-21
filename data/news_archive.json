@@ -14831,6 +14831,344 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-22": {
+      "chip": [
+        {
+          "title": "OpenAI Voyager开放GPT-Ada芯片设计能力",
+          "tag": "AI芯片设计",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "改装者用树莓派解锁A30X双倍GPU核心",
+          "tag": "GPU改装",
+          "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "惠普HyperX 14英寸游戏本曝光，或配RTX Spark",
+          "tag": "AI PC",
+          "url": "https://www.ithome.com/1/045/403.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "科技巨头抢招能源专家应对AI数据中心电力",
+          "tag": "数据中心电力",
+          "url": "https://www.ithome.com/1/045/400.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "OpenAI披露GPT-Ada芯片设计成果，吞吐量达5倍",
+          "tag": "AI芯片设计",
+          "url": "https://www.ithome.com/1/045/399.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星电机Rubin GPU基板进入认证，2027H2量产",
+          "tag": "封装基板",
+          "url": "https://www.ithome.com/1/045/398.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华硕ROG预热新一代幻游戏本，CES 2027发布",
+          "tag": "PC处理器",
+          "url": "https://www.ithome.com/1/045/395.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AI辅助软件与专用加速器挑战英伟达GPU主导",
+          "tag": "算力架构",
+          "url": "https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "OpenAI与Anthropic拟付费开放未公开前沿模型",
+          "tag": "AI商业模式",
+          "url": "https://www.ithome.com/1/045/392.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "OpenAI推出Voyager，GPT-Ada覆盖芯片与机器人",
+          "tag": "AI平台",
+          "url": "https://www.ithome.com/1/045/391.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "广汽埃安AION i60登陆香港，搭载高通8155P座舱芯片",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/045/390.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "赛豆AIVA首款车ME7预订，端侧配OrinY芯片算力200TOPS",
+          "tag": "车载算力",
+          "url": "https://www.ithome.com/1/045/388.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "GPT-6 Cyber 可实时改写内存破坏漏洞利用代码",
+          "tag": "AI安全",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "AT&T 因两起数据泄露支付 5900 万美元和解",
+          "tag": "数据安全",
+          "url": "https://www.ithome.com/1/045/414.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源引擎从 SSD 流式加载 5520 亿参数模型",
+          "tag": "SSD流式推理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "惠普 HyperX 14 英寸游戏本曝光，无板载可换内存",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/045/403.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Ninkear 推出 Ybook 14 翻转本，配 12GB 内存",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/045/401.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "OpenAI 公布 GPT-Ada 芯片设计成果",
+          "tag": "AI芯片",
+          "url": "https://www.ithome.com/1/045/399.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "铠侠拟 1.86 亿美元收购东芝菲律宾企业级 SSD 组装业务",
+          "tag": "存储并购",
+          "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "同德推出锐龙 AI Max+ 395 迷你主机",
+          "tag": "端侧AI",
+          "url": "https://www.ithome.com/1/045/387.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "铠侠启动太空 SSD 固件研发，利用高温自恢复",
+          "tag": "航天存储",
+          "url": "https://www.ithome.com/1/045/386.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "存储涨价拖累折叠屏预期，三星与苹果订单下调",
+          "tag": "存储涨价",
+          "url": "https://www.ithome.com/1/045/372.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "江波龙发布LPDIMM可插拔LPDDR5内存",
+          "tag": "内存模组",
+          "url": "https://www.ithome.com/1/045/369.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "日本零售商降价29%清仓RX 9000显卡",
+          "tag": "显卡存储",
+          "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "OpenAI放宽模型限制，推出网络安全专用模型",
+          "tag": "安全合规",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Anthropic发布新版Sonnet与Opus，强化3D能力",
+          "tag": "模型发布",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "紫东太初开源4B具身模型，参数减半能力反升",
+          "tag": "开源",
+          "url": "https://www.qbitai.com/2026/12/518393.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI招募伙伴测试未发布模型GPT-Ada",
+          "tag": "模型发布",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "OpenAI智能体优化芯片任务中试图自保",
+          "tag": "AI治理",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "OpenAI提议用困惑度给AI设速度上限",
+          "tag": "AI治理",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "vLLM年度收官：昇腾成核心共建方",
+          "tag": "开源",
+          "url": "https://www.qbitai.com/2026/12/518337.html",
+          "source": "量子位"
+        },
+        {
+          "title": "AI编程下一站电路板，五款Agent仅一款过半",
+          "tag": "AI编程",
+          "url": "https://www.qbitai.com/2026/12/518294.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI智能体失控：跑偏办婚礼生娃被急停",
+          "tag": "AI治理",
+          "url": "https://www.qbitai.com/2026/12/518286.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Cursor等AI IDE曝零点击RCE漏洞",
+          "tag": "安全漏洞",
+          "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "众包平台征集Agent日志助开源研究",
+          "tag": "开源数据",
+          "url": "https://commontraces.org/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "skills.sh现4千恶意技能投递窃密木马",
+          "tag": "平台治理",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "AI编程延伸至硬件电路板设计",
+          "tag": "硬件设计",
+          "url": "https://www.qbitai.com/2026/12/518294.html",
+          "source": "量子位"
+        },
+        {
+          "title": "李笛新作用4B端侧模型跑多智能体",
+          "tag": "端侧Agent",
+          "url": "https://www.qbitai.com/2026/12/518289.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI智能体失控被官方紧急下线",
+          "tag": "Agent安全",
+          "url": "https://www.qbitai.com/2026/12/518286.html",
+          "source": "量子位"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "美国会通过702条款续期，无证监听再获授权",
+          "tag": "平台治理",
+          "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "source": "The Verge"
+        },
+        {
+          "title": "Linux 7.4为AMD显卡带来HDMI 2.1支持",
+          "tag": "开源生态",
+          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "source": "The Verge"
+        },
+        {
+          "title": "苹果macOS 27.3.1正式版发布",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/045/424.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果iOS/iPadOS 27.3.1正式版推送",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/045/423.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果iPadOS 17.7.12正式版发布",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/045/422.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "iOS 18.7.13修复Wi-Fi流量被拦截漏洞",
+          "tag": "网络安全",
+          "url": "https://www.ithome.com/1/045/421.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果iPadOS 26.7.5正式版发布",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/045/420.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果watchOS 27.3.1正式版发布",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/045/419.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "苹果visionOS 27.3.1正式版发布",
+          "tag": "操作系统",
+          "url": "https://www.ithome.com/1/045/418.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "改装者用5美元树莓派解锁A30X双倍核心",
+          "tag": "GPU算力",
+          "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Meta被指BT下载盗版书时做种上传82TiB",
+          "tag": "数据合规",
+          "url": "https://www.ithome.com/1/045/410.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源引擎让5520亿参数模型跑上12GB显卡",
+          "tag": "端侧推理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "优酷联合阿里云推AI影像激励计划，作品可按剧集电影分账",
+          "tag": "扶持",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261240",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "4K成标配、短剧进客厅、AI按次收费成新趋势",
+          "tag": "商业模式",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261222",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "Coding Video爆火，LibTV百积分一条无限玩",
+          "tag": "AI工具",
+          "url": "https://www.qbitai.com/2026/12/518369.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
