@@ -15169,6 +15169,326 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-23": {
+      "chip": [
+        {
+          "title": "无锡首个昇腾950DT算力集群上线",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/045/995.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "黄仁勋：接班人规划已写成文件",
+          "tag": "公司治理",
+          "url": "https://www.ithome.com/1/045/993.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "OPPO Pad 5 Pro颜色命名变更为金色棕色紫色",
+          "tag": "消费电子",
+          "url": "https://www.ithome.com/1/045/988.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中国半导体协会就美出口管制法案发声明",
+          "tag": "出口管制",
+          "url": "https://www.ithome.com/1/045/957.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "谷歌代号Lime迷你主机曝光",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/045/955.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华硕V16游戏本直降750美元",
+          "tag": "消费电子",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "摩根大通下调全球CoWoS需求预期",
+          "tag": "先进封装",
+          "url": "https://www.ithome.com/1/045/946.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "2027年定制AI芯片出货或首超GPU",
+          "tag": "AI芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "ASML与欧盟谴责美国新对华设备禁令",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "REDMI电视A Pro 43 2027首发1499元",
+          "tag": "消费电子",
+          "url": "https://www.ithome.com/1/045/923.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美国会全票通过三项对华AI芯片管制法案",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美参议院连夜通过对华芯片出口管制一揽子法案",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "江波龙推出LPDIMM可插拔低功耗内存",
+          "tag": "内存形态",
+          "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "芝奇DDR5-6000 C36内存评测：EXPO调优性能突出",
+          "tag": "内存评测",
+          "url": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "无锡首个昇腾950DT算力集群上线",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/045/995.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "群联PCIe 5.0主控量产抗量子加密",
+          "tag": "存储安全",
+          "url": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "铭凡CES 2027迷你主机曝光：支持128GB DDR5",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/045/954.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔Xe3P架构原生支持FP8，配160GB LPDDR5X",
+          "tag": "AI芯片",
+          "url": "https://www.ithome.com/1/045/953.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "OpenWrt 25.12.7修复9.8分严重漏洞",
+          "tag": "网络安全",
+          "url": "https://www.ithome.com/1/045/951.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "磐镭WO7迷你主机上市：16GB LPDDR5+512GB SSD",
+          "tag": "消费终端",
+          "url": "https://www.ithome.com/1/045/929.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "REDMI电视A Pro 43 2027发售：1.5GB+32GB存储",
+          "tag": "消费终端",
+          "url": "https://www.ithome.com/1/045/923.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "RTX 5060整机促销：32GB DDR5+1TB SSD售1699美元",
+          "tag": "整机市场",
+          "url": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "东阳光推标准化灵巧操作数据集，不用手套",
+          "tag": "具身数据",
+          "url": "https://www.qbitai.com/2026/12/518786.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "METR独立评估Anthropic智能体管控系统",
+          "tag": "AI安全",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "研究称智能体运行框架成本可高出5倍",
+          "tag": "成本优化",
+          "url": "https://ut-infraai.github.io/2026/12/22/hopt/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "研究：三分之二失败的智能体运行以done收尾",
+          "tag": "可观测性",
+          "url": "https://hashgrid.ai/blog/agent-status-reports/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Stube推出40毫米智能体专用迷你电脑",
+          "tag": "AI硬件",
+          "url": "https://stube.store/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Causalens提出模型与框架解耦方案",
+          "tag": "工具链",
+          "url": "https://computronium.causalens.com/blog/harness-independence",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Hyperkube开源智能体容器可观测性实验项目",
+          "tag": "可观测性",
+          "url": "https://hyperkube.org/repos/container-observability-lab",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Meta推出Muse Network支持智能体间协同",
+          "tag": "平台生态",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Fal.ai收购Stencil Labs及其omp编程智能体",
+          "tag": "并购",
+          "url": "https://fal.ai/blog/omp-and-the-age-of-creative-coding",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent Horde发布终端多智能体集群工具",
+          "tag": "多智能体",
+          "url": "https://agent-horde.dev/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者讨论智能体编排应由超级智能体还是确定性服务主导",
+          "tag": "架构选型",
+          "url": "https://news.ycombinator.com/item?id=51008079",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "AI Agent 不是你的下一个客户",
+          "tag": "商业模式",
+          "url": "https://pawelbrodzinski.substack.com/p/an-ai-agent-is-not-your-next-customer",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Engram-cortex 开源图原生 Agent 记忆召回",
+          "tag": "开源",
+          "url": "https://github.com/jmm2020/engram-cortex",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "加州破获800万美元GPU盗窃团伙",
+          "tag": "供应链安全",
+          "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "GPUScope漏洞借GPU活动跨标签页窃密",
+          "tag": "安全漏洞",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "无锡首个昇腾950DT算力集群上线",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/045/995.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AI账号黑市致初创公司损失超4100万美元",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/045/990.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔Crescent Island获中国云厂商220亿美元意向",
+          "tag": "AI芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "铭凡CES 2027将推Nova Lake H迷你主机",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/045/954.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华硕V16游戏本直降750美元至900美元内",
+          "tag": "消费电子",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英特尔Xe3P架构加入原生FP8支持",
+          "tag": "AI芯片",
+          "url": "https://www.ithome.com/1/045/953.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "OpenWrt修复CVSS 9.8分远程提权漏洞",
+          "tag": "安全漏洞",
+          "url": "https://www.ithome.com/1/045/951.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "W3C遭未授权访问并重置全部账户密码",
+          "tag": "网络安全",
+          "url": "https://www.ithome.com/1/045/949.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "赛力斯申请问界E9/E8/E7商标，或进军轿车",
+          "tag": "智能汽车",
+          "url": "https://www.ithome.com/1/045/945.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "2027年定制AI芯片出货量或首超AI GPU",
+          "tag": "AI芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "抖音上线AI互动「小站」押注短剧新形态",
+          "tag": "AI互动",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261283",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "AI短剧周报：甜宠单剧播放量达17亿",
+          "tag": "内容爆款",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261269",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "腾讯视频披露分账生态：19部破千万",
+          "tag": "分账生态",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261261",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "内容人弃竖屏转横屏，押注爱优腾",
+          "tag": "内容转型",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261272",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
