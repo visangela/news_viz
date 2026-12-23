@@ -15489,6 +15489,248 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-24": {
+      "chip": [
+        {
+          "title": "英伟达App叠层缺陷致7TB写入",
+          "tag": "软件缺陷",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "中企三年签5.12亿美元受限英伟达芯片",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "PS5新固件越狱工具开源",
+          "tag": "开源",
+          "url": "https://www.ithome.com/1/046/604.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "雷军称中国手机市场最离谱",
+          "tag": "市场竞争",
+          "url": "https://www.ithome.com/1/046/601.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小米基金入股精测电子半导体测试子公司",
+          "tag": "产业投资",
+          "url": "https://www.ithome.com/1/046/593.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "定制AI芯片2027年销量或超GPU",
+          "tag": "定制芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "技嘉游戏本待机过热致键盘变形",
+          "tag": "散热安全",
+          "url": "https://www.ithome.com/1/046/591.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Nothing入门新机Phone(4c)曝光",
+          "tag": "终端产品",
+          "url": "https://www.ithome.com/1/046/585.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "基辛格谈中国FEL光刻技术路线",
+          "tag": "光刻技术",
+          "url": "https://www.ithome.com/1/046/582.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星半导体员工获100%基本薪奖金",
+          "tag": "薪酬激励",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Okta称中国关联黑客用智能体AI攻击芯片厂",
+          "tag": "网络安全",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "平板销量低迷，三星取消17英寸折叠平板计划",
+          "tag": "折叠屏",
+          "url": "https://www.ithome.com/1/046/571.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "微软修复WinUI内存泄漏，占用降九成",
+          "tag": "内存管理",
+          "url": "https://www.ithome.com/1/046/587.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Nothing入门机Phone (4c)曝光，最高128GB存储",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/046/585.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "天马：存储涨价削弱屏幕价差，LCD仍有空间",
+          "tag": "显示面板",
+          "url": "https://www.ithome.com/1/046/575.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Nothing暗示手表、笔记本与折叠屏新品",
+          "tag": "AI终端",
+          "url": "https://www.ithome.com/1/046/568.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AMD联合Panmnesia推进跨机架CXL内存共享",
+          "tag": "CXL互连",
+          "url": "https://www.ithome.com/1/046/567.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "铠侠获JAXA资助，研发在轨SSD自修复固件",
+          "tag": "闪存技术",
+          "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Best Buy主机套装含32GB内存，省456美元",
+          "tag": "内存渠道",
+          "url": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "TrendForce预测2027年NAND轻度过剩、DRAM改善",
+          "tag": "存储周期",
+          "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Anthropic内部智能体接管运营，人类追赶不及",
+          "tag": "组织形态",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "国产125B生命科学模型多项评测超GPT-6.2",
+          "tag": "科学模型",
+          "url": "https://www.qbitai.com/2026/12/518952.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Claude Code之父长文：人类只剩想象力",
+          "tag": "AI编程",
+          "url": "https://www.qbitai.com/2026/12/518900.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "E2B对比Firecracker与GVisor沙箱方案",
+          "tag": "Agent沙箱",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claude Code之父长文称人类只剩想象力",
+          "tag": "编码Agent",
+          "url": "https://www.qbitai.com/2026/12/518900.html",
+          "source": "量子位"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "Nvidia App 截图触发7TB写入Bug",
+          "tag": "软件缺陷",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "中企三年签5.12亿美元受限英伟达芯片",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "摩根士丹利：2050年机器人硬件达25万亿美元",
+          "tag": "机器人",
+          "url": "https://www.ithome.com/1/046/600.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Anthropic限制Claude数学与预训练能力",
+          "tag": "平台治理",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "source": "The Verge"
+        },
+        {
+          "title": "定制AI芯片2027年出货量预计超GPU",
+          "tag": "定制芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "技嘉游戏本待机过热致键盘变形",
+          "tag": "散热安全",
+          "url": "https://www.ithome.com/1/046/591.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "社区Mod为AMD旧卡带来6倍帧生成",
+          "tag": "GPU生态",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华为工程师优化Linux调度降低EPYC延迟",
+          "tag": "内核优化",
+          "url": "https://www.ithome.com/1/046/584.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "法拉第未来加州机器人工厂启动试生产",
+          "tag": "机器人制造",
+          "url": "https://www.ithome.com/1/046/581.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "微软解释XBOX故障：云服务器数据不同步",
+          "tag": "云服务",
+          "url": "https://www.ithome.com/1/046/574.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "赛力斯注册问界E系列商标，拟拓轿车序列",
+          "tag": "车型布局",
+          "url": "https://www.ithome.com/1/046/573.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SteamOS新版让英伟达GPU接近稳定可用",
+          "tag": "操作系统",
+          "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "物原科技发布TensorAxiom，工业仿真迈入通用物理基础模型时代",
+          "tag": "物理基础模型",
+          "url": "https://www.qbitai.com/2026/12/519067.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
