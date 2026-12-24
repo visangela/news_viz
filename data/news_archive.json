@@ -15731,6 +15731,320 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-25": {
+      "chip": [
+        {
+          "title": "AI公司寻求最长7年内存长约",
+          "tag": "存储供应",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "二手GTX 1650显存用双面胶散热",
+          "tag": "散热材料",
+          "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "安卓掌机新机闪存磨损高达60%",
+          "tag": "闪存回收",
+          "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "京东方获苹果11英寸iPad OLED订单",
+          "tag": "面板供应链",
+          "url": "https://www.ithome.com/1/047/235.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Moto G88曝光搭载骁龙6 Gen 5",
+          "tag": "移动芯片",
+          "url": "https://www.ithome.com/1/047/233.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星S24国行推送One UI 9.0",
+          "tag": "AI终端",
+          "url": "https://www.ithome.com/1/047/232.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "我国一箭三星发射遥感五十一号",
+          "tag": "航天发射",
+          "url": "https://www.ithome.com/1/047/231.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "理想L6流媒体后视镜后装上线",
+          "tag": "车载芯片",
+          "url": "https://www.ithome.com/1/047/224.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "台积电产能利用率升至97%",
+          "tag": "晶圆代工",
+          "url": "https://www.ithome.com/1/047/221.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中国芯片设备进口额创315亿美元纪录",
+          "tag": "设备进口",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "奇瑞iCAR第20万台下线，搭载地平线芯片",
+          "tag": "智驾芯片",
+          "url": "https://www.ithome.com/1/047/217.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔CEO陈立武成立创投基金募资超8000万美元",
+          "tag": "创投",
+          "url": "https://www.ithome.com/1/047/183.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "AI公司寻求最长7年内存长约",
+          "tag": "供需长约",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "安卓掌机新机闪存磨损达60%",
+          "tag": "存储质量",
+          "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Win11将内置原生NVMe驱动",
+          "tag": "系统驱动",
+          "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "摩托罗拉Moto G88配置曝光",
+          "tag": "手机终端",
+          "url": "https://www.ithome.com/1/047/233.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "小米18 Ultra超大杯或停更",
+          "tag": "产品策略",
+          "url": "https://www.ithome.com/1/047/229.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星SK海力士展示DRAM新路线",
+          "tag": "DRAM技术",
+          "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "MemTest86 V12适配新平台",
+          "tag": "测试工具",
+          "url": "https://www.ithome.com/1/047/205.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "荣耀WIN H7焕新版上市",
+          "tag": "终端定价",
+          "url": "https://www.ithome.com/1/047/204.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "汉王M10 Max墨水屏本发布",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/047/190.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Things待办应用接入ChatGPT与Claude",
+          "tag": "应用集成",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Claude Code之父称95%任务已上云",
+          "tag": "AI编程",
+          "url": "https://www.qbitai.com/2026/12/519147.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI算法专家创业做具身智能",
+          "tag": "具身智能",
+          "url": "https://www.qbitai.com/2026/12/519232.html",
+          "source": "量子位"
+        },
+        {
+          "title": "谷歌复盘Gemini成功路径",
+          "tag": "模型复盘",
+          "url": "https://www.qbitai.com/2026/12/519214.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "X-Mas论文：异构大模型多智能体系统",
+          "tag": "多智能体",
+          "url": "https://arxiv.org/abs/2505.16997",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "METR测试：AI智能体能否在Anthropic内部失控",
+          "tag": "智能体安全",
+          "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent Experience原则提出，智能体成新用户",
+          "tag": "交互设计",
+          "url": "https://diwank-memstore.github.io/ax/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Smenos：Rust打造可持久沙箱多智能体集群",
+          "tag": "开源框架",
+          "url": "https://github.com/vitsalis/smenos",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "智能体记忆的苦涩教训：测试时生成检索算法",
+          "tag": "智能体记忆",
+          "url": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "EdgeForager：免费开源市场调研智能体",
+          "tag": "开源",
+          "url": "https://github.com/weijianzhg/edgeforager",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "ChunkHound：为每个智能体配一只猎犬",
+          "tag": "检索工具",
+          "url": "https://chunkhound.ai/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Vskill：安装脚本前先询问的技能安装器",
+          "tag": "供应链安全",
+          "url": "https://github.com/anton-abyzov/vskill",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "用MCP让智能体搭建弹珠轨道",
+          "tag": "MCP生态",
+          "url": "https://dthree.me/marbles/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Freefall：Windows端免手语音屏幕智能体",
+          "tag": "桌面智能体",
+          "url": "https://github.com/voyager67/freefall-windows",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "VoidZero发布JS工具链Agent提示词",
+          "tag": "开发工具",
+          "url": "https://perf.voidzero.dev/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "人人都有Agent后超额收益还剩什么",
+          "tag": "量化投资",
+          "url": "https://quantailab.substack.com/p/what-alpha-will-exist-when-everyone",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "潞晨昇腾打通世界模型训练全链路",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/047/237.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "联想高管称AI时代不能躺平观望",
+          "tag": "产业观点",
+          "url": "https://www.ithome.com/1/047/236.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "蔡浩宇AI游戏《星之低语》停服退款",
+          "tag": "AI游戏",
+          "url": "https://www.ithome.com/1/047/223.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华为助巴基斯坦建成首个5G室内网",
+          "tag": "5G网络",
+          "url": "https://www.ithome.com/1/047/220.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "PS5原生运行Win11项目开源",
+          "tag": "开源",
+          "url": "https://www.ithome.com/1/047/218.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华为乾崑智驾80亿投入云端算力",
+          "tag": "智驾算力",
+          "url": "https://www.ithome.com/1/047/206.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "MemTest86 V12适配新处理器",
+          "tag": "处理器",
+          "url": "https://www.ithome.com/1/047/205.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "AI辅助优化让老AMD处理器提速6.5倍",
+          "tag": "编译器优化",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "荣耀WIN H7焕新版开售11099元",
+          "tag": "游戏本",
+          "url": "https://www.ithome.com/1/047/204.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "追觅获京东注资后销量增近7倍",
+          "tag": "供应链",
+          "url": "https://www.ithome.com/1/047/203.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美出口管制漏洞：中企可租用美境内GPU",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "荷兰法院裁定Meta停售智能眼镜",
+          "tag": "平台治理",
+          "url": "https://www.ithome.com/1/047/182.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "银发流量成AI短剧新入口",
+          "tag": "用户结构",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261347",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
