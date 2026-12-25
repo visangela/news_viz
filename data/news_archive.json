@@ -16045,6 +16045,284 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-26": {
+      "chip": [
+        {
+          "title": "七彩虹X870E火神主板3999元上市",
+          "tag": "主板",
+          "url": "https://www.ithome.com/1/047/761.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "iQOO16R定制天玑9600M竞速版",
+          "tag": "手机芯片",
+          "url": "https://www.ithome.com/1/047/757.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星推碧蓝幻想联名存储礼盒",
+          "tag": "存储",
+          "url": "https://www.ithome.com/1/047/755.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "乐道L70谍照曝光或配激光雷达",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/047/750.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "沐曦称国产算力已跨过可用关口",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/047/741.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "特朗普将签署AI芯片与设备出口法案",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Cerebras晶圆级芯片寿命遭诉讼质疑",
+          "tag": "AI芯片",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美新规致英伟达AI芯片二手市场积压",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "完好英伟达服务器以废料名义走私入华",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "七彩虹X870E火神主板3999元上市",
+          "tag": "主板存储",
+          "url": "https://www.ithome.com/1/047/761.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "十铨DDR5-6400 C32内存评测",
+          "tag": "内存评测",
+          "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "三星推碧蓝幻想联名存储礼盒",
+          "tag": "品牌联名",
+          "url": "https://www.ithome.com/1/047/755.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长鑫科技首次回购5亿元股份",
+          "tag": "财报回购",
+          "url": "https://www.ithome.com/1/047/730.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Linux补丁提升AMD Zen内存性能",
+          "tag": "开源优化",
+          "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "LG Gram Pro 17发布配1TB存储",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/047/661.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "七彩虹B850M主板升级双Gen5 M.2",
+          "tag": "主板存储",
+          "url": "https://www.ithome.com/1/047/660.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "腾讯云MiniMax沙箱优化提速强化学习",
+          "tag": "云算力",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Anthropic被曝限制员工参与开放AI研究",
+          "tag": "平台治理",
+          "url": "https://www.qbitai.com/2026/12/519486.html",
+          "source": "量子位"
+        },
+        {
+          "title": "范式智能开源4B端侧机器人规划模型",
+          "tag": "端侧模型",
+          "url": "https://www.qbitai.com/2026/12/519396.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI多智能体实验上演自组织婚礼",
+          "tag": "多智能体",
+          "url": "https://www.qbitai.com/2026/12/519354.html",
+          "source": "量子位"
+        },
+        {
+          "title": "TechCrunch评OpenAI反资本诗人智能体",
+          "tag": "多智能体",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI"
+        }
+      ],
+      "agent": [
+        {
+          "title": "开源Claude代理流水线：以代码判定任务完成",
+          "tag": "开源",
+          "url": "https://github.com/itguruhaseeb/software-factory",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者称已弃读代码，全面转向Agent应用",
+          "tag": "开发范式",
+          "url": "https://thisisfatih.com/posts/i-stopped-reading-code-vs-code-to-agent-apps",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源BYOK桌面Agent工作站Struct发布",
+          "tag": "开源",
+          "url": "https://f-ai-labs.github.io/F-AI_HQ/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "FlowReplay：录制与回放Agent工具调用",
+          "tag": "可观测性",
+          "url": "https://github.com/Gonzaa21/flowreplay",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Cognition将编码Agent Devin引入iPhone和iPad",
+          "tag": "产品发布",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "谷歌用ADK与MCP搭建数据中心供应链AI平台",
+          "tag": "平台架构",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Teletext Museum：复古图文电视资料馆上线",
+          "tag": "技术文化",
+          "url": "https://teletext.mb21.co.uk/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Ephem：Windows Agent监控与紧急制动开关",
+          "tag": "安全治理",
+          "url": "https://github.com/ZainYoussef/Ephem",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "腾讯云AI网关新版：模型、MCP、Agent三网关合一",
+          "tag": "平台治理",
+          "url": "https://www.qbitai.com/2026/12/519436.html",
+          "source": "量子位"
+        },
+        {
+          "title": "TalkTrace：自托管语音与DOM反馈SDK",
+          "tag": "开发工具",
+          "url": "https://github.com/vivekrajanna/talktrace",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源AI交易Agent分发难，开发者求助获客",
+          "tag": "产品分发",
+          "url": "https://news.ycombinator.com/item?id=51045045",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "OpenAI展示17个Agent自主办婚礼养娃",
+          "tag": "多Agent协作",
+          "url": "https://www.qbitai.com/2026/12/519354.html",
+          "source": "量子位"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "沐曦：国产算力跨过可用关口，2027供应链紧张",
+          "tag": "国产算力",
+          "url": "https://www.ithome.com/1/047/741.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Radeon VII 七年未撕导热垫保护膜",
+          "tag": "显卡品控",
+          "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "黄仁勋回归英伟达，创始人神话的暗面",
+          "tag": "公司治理",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "source": "The Verge"
+        },
+        {
+          "title": "Linux删67行代码，AMD Zen性能提升8%",
+          "tag": "内核优化",
+          "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "第三方工具绕过Win11 27H2 UEFI硬性要求",
+          "tag": "平台兼容",
+          "url": "https://www.ithome.com/1/047/664.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美出口新限制致英伟达AI芯片出现过剩",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达AI服务器伪装烧毁走私入华",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "drama": [
+        {
+          "title": "短剧出海加速抢占全球大屏",
+          "tag": "出海渠道",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261384",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "喜马拉雅推AI漫剧激励计划",
+          "tag": "扶持",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261399",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "腾讯云联合MiniMax优化RL沙箱",
+          "tag": "训练基建",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "source": "量子位"
+        },
+        {
+          "title": "腾讯云AI网关合一面向Agent",
+          "tag": "平台治理",
+          "url": "https://www.qbitai.com/2026/12/519436.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
