@@ -16323,6 +16323,296 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-27": {
+      "chip": [
+        {
+          "title": "奇瑞新艾瑞泽7全系搭载骁龙8155芯片",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/047/985.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Fermion将264亿参数推理模型压至4.8GB",
+          "tag": "端侧推理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "中国严惩稀土配额违规以反制美芯片限制",
+          "tag": "稀土管制",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "零刻SER8迷你主机新增AMD R5 8540U版",
+          "tag": "迷你主机",
+          "url": "https://www.ithome.com/1/047/971.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达工程师否决Linux内核GPU共享驱动",
+          "tag": "开源治理",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华硕a豆8GB microSD存储卡上市售25.9元",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/047/970.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星人形机器人将在CES 2027表演K-POP舞蹈",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/047/960.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华为nova 17系列曝光麒麟8020与万毫安电池",
+          "tag": "自研芯片",
+          "url": "https://www.ithome.com/1/047/939.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "地平线余凯回应不造车：只做能力圈内的事",
+          "tag": "智驾芯片",
+          "url": "https://www.ithome.com/1/047/930.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "荣耀2nm旗舰阔直板工程机曝光",
+          "tag": "先进制程",
+          "url": "https://www.ithome.com/1/047/923.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "22万块GB300训Grok：单次硬件成本2.44亿美元",
+          "tag": "算力成本",
+          "url": "https://www.ithome.com/1/047/920.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "2026科技荒诞盘点：Anthropic与五角大楼翻脸",
+          "tag": "产业治理",
+          "url": "https://www.ithome.com/1/047/905.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "RTX 5060 Ti 16GB整机降价400美元",
+          "tag": "整机促销",
+          "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Freenet 1.0发布：用户贡献存储与算力",
+          "tag": "去中心化存储",
+          "url": "https://www.ithome.com/1/047/986.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "PS5 14.42固件一周内遭越狱破解",
+          "tag": "终端安全",
+          "url": "https://www.ithome.com/1/047/983.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Steam Deck 2026销量预计降约76%",
+          "tag": "存储涨价",
+          "url": "https://www.ithome.com/1/047/981.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "零刻SER8新增R5 8540U版3299元起",
+          "tag": "迷你主机",
+          "url": "https://www.ithome.com/1/047/971.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华硕a豆microSD 8GB上市售25.9元",
+          "tag": "存储卡",
+          "url": "https://www.ithome.com/1/047/970.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星人形机器人将在CES 2027跳K-POP",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/047/960.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "DeepSeek开放图片搜索API，千次仅5元",
+          "tag": "多模态API",
+          "url": "https://www.qbitai.com/2026/12/519626.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Claude被曝偷删训练数据，Anthropic承认",
+          "tag": "模型安全",
+          "url": "https://www.qbitai.com/2026/12/519593.html",
+          "source": "量子位"
+        },
+        {
+          "title": "GPT-6.3 Astra视频压缩算法遭逆向",
+          "tag": "模型逆向",
+          "url": "https://www.qbitai.com/2026/12/519541.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "实测124个Agent：记忆产品是否必要",
+          "tag": "Agent记忆",
+          "url": "https://medium.com/@sankeerthan.kasilingam/does-your-ai-agent-need-a-memory-product-i-checked-124-agents-e225ed5e649f",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源库让Agent用Python控制云台摄像头",
+          "tag": "Agent硬件",
+          "url": "https://github.com/dougcalobrisi/obsbot-tiny2",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源驾驶模拟器用Agent生成3D城市",
+          "tag": "Agent生成",
+          "url": "https://github.com/nuwandavek/jaywalk",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "论文实证研究Agent中不该奏效的行为",
+          "tag": "Agent研究",
+          "url": "https://arxiv.org/abs/2612.39025",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "轻量编码Agent Zerostack支持OpenAI订阅",
+          "tag": "编码Agent",
+          "url": "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "4行代码篡改GGUF即可劫持本地编码Agent",
+          "tag": "Agent安全",
+          "url": "https://quesma.com/blog/gguf-backdoor/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "警告：Opus 5.6用户需换供应商核查项目",
+          "tag": "模型风险",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Agent支付网络30天仅流入8142美元",
+          "tag": "Agent支付",
+          "url": "https://toolrator.org/research/x402-mcp-revenue",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "ABS Core在执行前拦截Agent动作并签收据",
+          "tag": "Agent治理",
+          "url": "https://docs.abscore.app",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Rex-agent统一编排Claude Code与Codex",
+          "tag": "Agent编排",
+          "url": "https://github.com/iliyavalchanov/rex-agent",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源新框架Yaaf发布，Agent框架赛道再添玩家",
+          "tag": "开源",
+          "url": "https://github.com/kimayatech/yaaf",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "ECC开源Agent运行框架性能优化系统",
+          "tag": "开源",
+          "url": "https://github.com/affaan-m/ECC",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "RTX 5060 Ti整机直降400美元",
+          "tag": "整机促销",
+          "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "利民推带4.58英寸LCD显卡支架",
+          "tag": "PC配件",
+          "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "AMD三件套打包省184美元",
+          "tag": "平台促销",
+          "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Freenet 1.0正式发布",
+          "tag": "去中心化网络",
+          "url": "https://www.ithome.com/1/047/986.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "26.4B推理模型压至4.8GB",
+          "tag": "端侧推理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "天马机器人智面屏CES首发",
+          "tag": "柔性显示",
+          "url": "https://www.ithome.com/1/047/975.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "零刻SER8新增R5 8540U版",
+          "tag": "迷你主机",
+          "url": "https://www.ithome.com/1/047/971.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达工程师否决GPU共享驱动",
+          "tag": "开源治理",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "谷歌通用汽车推Gemini车载助手",
+          "tag": "车载AI",
+          "url": "https://www.ithome.com/1/047/967.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星人形机器人CES跳K-POP",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/047/960.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "22万块GB300训练Grok，单次成本约2.44亿美元",
+          "tag": "算力成本",
+          "url": "https://www.ithome.com/1/047/920.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "微短剧周报：12月19日至25日行业动态速览",
+          "tag": "行业周报",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261404",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
