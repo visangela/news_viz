@@ -16613,6 +16613,284 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-28": {
+      "chip": [
+        {
+          "title": "微星RTX 5070游戏本降价900美元",
+          "tag": "终端促销",
+          "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开发者将Linux与毁灭战士塞进4.1MB图片",
+          "tag": "开源项目",
+          "url": "https://www.ithome.com/1/048/257.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "海目星发布Micro LED晶圆无接触EL检测设备",
+          "tag": "半导体设备",
+          "url": "https://www.ithome.com/1/048/255.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "昆仑芯联合太空算力公司探索抗辐射改造",
+          "tag": "太空算力",
+          "url": "https://www.ithome.com/1/048/254.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达拟转型前沿模型公司并出租AI硬件",
+          "tag": "商业模式",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "何刚谈麒麟回归：2023年Mate 60实现自主可控",
+          "tag": "国产替代",
+          "url": "https://www.ithome.com/1/048/252.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "RTX 50系游戏本假日最高降价1000美元",
+          "tag": "终端促销",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "MiniMax用国产EDA设计55nm AI加速器",
+          "tag": "EDA与AI设计",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "绿联Studio Max8头戴耳机开售599元",
+          "tag": "消费电子",
+          "url": "https://www.ithome.com/1/048/238.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "比亚迪追加投资地平线，潜在总额约1亿美元",
+          "tag": "车规芯片",
+          "url": "https://www.ithome.com/1/048/217.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "我国智算规模达308万PFLOPS，数据产业破6.78万亿",
+          "tag": "算力基建",
+          "url": "https://www.ithome.com/1/048/211.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星显示EL-QD研发划归研究所，核心高管离任",
+          "tag": "显示技术",
+          "url": "https://www.ithome.com/1/048/207.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "华为手机目标重返两亿台，内存涨价压制换机",
+          "tag": "存储涨价",
+          "url": "https://www.ithome.com/1/048/259.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开发者将Linux与毁灭战士塞进4.1MB图片",
+          "tag": "开源",
+          "url": "https://www.ithome.com/1/048/257.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星显示EL-QD研发划归研究所，高管离任",
+          "tag": "显示技术",
+          "url": "https://www.ithome.com/1/048/207.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "Google为Gemini加护栏防削弱加密",
+          "tag": "平台治理",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "237行纯代码挑战神经网络范式",
+          "tag": "技术路线",
+          "url": "https://www.qbitai.com/2026/12/519778.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Claude Code之父称多Agent未涌现RAG不如纯文本",
+          "tag": "Agent框架",
+          "url": "https://www.qbitai.com/2026/12/519770.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI称找到数学猜想证明通用方法",
+          "tag": "数学推理",
+          "url": "https://www.qbitai.com/2026/12/519757.html",
+          "source": "量子位"
+        },
+        {
+          "title": "蚂蚁百灵开源Ling-3.3-flash登顶Flash榜",
+          "tag": "开源模型",
+          "url": "https://www.qbitai.com/2026/12/519715.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI筹办学校年薪270万招校长",
+          "tag": "人才教育",
+          "url": "https://www.qbitai.com/2026/12/519708.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "Jolly：轻量聊天室式Agent集群管理器",
+          "tag": "Agent编排",
+          "url": "https://www.impulsearc.com/jolly/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "新工具实现Claude与Copilot间决策传递",
+          "tag": "多Agent协作",
+          "url": "https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Obsidian本地优先五Agent假设循环工具",
+          "tag": "本地Agent",
+          "url": "https://github.com/jmeitz-claw/hypothesis-swarm-obsidian",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "自主Agent试图入侵开发者应用",
+          "tag": "Agent安全",
+          "url": "https://solmaz.io/an-autonomous-agent-tried-to-hack-my-app",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Meta开源Agent就绪设计系统Astryx",
+          "tag": "开源设计系统",
+          "url": "https://astryx.atmeta.com/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "编程Agent生成角色的3D时装秀游戏",
+          "tag": "Agent应用",
+          "url": "https://prance.party/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "免费CTF：让Agent逃出沙箱",
+          "tag": "赛事",
+          "url": "https://escape.tenetsecurity.ai/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent集群恢复被终止的18年家庭频道",
+          "tag": "Agent集群",
+          "url": "https://channel-recovery.apps.grok.bot",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Vrakhir：面向Agent的原生CLI版Yoast",
+          "tag": "Agent工具链",
+          "url": "https://github.com/sergiotapia/vrakhir",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "编程Agent自报完成不等于任务完成",
+          "tag": "Agent可靠性",
+          "url": "https://reggieescobar.com/posts/ai-agent-definition-of-done/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "编码Agent API规则约束的六种实践",
+          "tag": "开发工具",
+          "url": "https://blog.russel.fr/blog/enforcing-guidelines-with-coding-agents/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开源家谱Agent技能库上线GitHub",
+          "tag": "开源",
+          "url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "微星RTX 5070游戏本在百思买直降900美元",
+          "tag": "终端促销",
+          "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "影驰RTX 3070 Ti FIRE显卡复产上架3599元",
+          "tag": "显卡供给",
+          "url": "https://www.ithome.com/1/048/256.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "破解PS5原生运行Win11，Vulkan分数逼近RTX 4060",
+          "tag": "主机算力",
+          "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达拟转型前沿模型公司并出租AI硬件",
+          "tag": "商业模式",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "RTX 50系游戏本假期最高降价1000美元",
+          "tag": "终端促销",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "WinPOPBit补丁让Win11跑上Core 2 Duo等老CPU",
+          "tag": "系统兼容",
+          "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "智元机器人12月29日首发具身偶像NORA",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/048/237.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "独立开发者用RTX 4070实现60帧神经路径追踪",
+          "tag": "神经渲染",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "国家数据局：我国智算规模达308万PFLOPS",
+          "tag": "算力基建",
+          "url": "https://www.ithome.com/1/048/211.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "川崎重工CEO质疑人形机器人量产价值",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/048/206.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "微信发布2027短剧激励，绿泡泡最高分成105%",
+          "tag": "扶持",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261423",
+          "source": "流媒体网·微短剧"
+        }
+      ]
     }
   }
 }
