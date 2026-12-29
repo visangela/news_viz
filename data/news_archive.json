@@ -16891,6 +16891,264 @@
           "source": "流媒体网·微短剧"
         }
       ]
+    },
+    "2026-12-29": {
+      "chip": [
+        {
+          "title": "《羊蹄山之魂》非官方PC移植支持DLSS光追",
+          "tag": "游戏芯片",
+          "url": "https://www.ithome.com/1/048/824.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星One UI 9.5为所有照片添加内容凭证",
+          "tag": "内容溯源",
+          "url": "https://www.ithome.com/1/048/820.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "vivo Pad FE曝光搭载紫光展锐T7300",
+          "tag": "国产芯片",
+          "url": "https://www.ithome.com/1/048/816.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星XCover 8三防机改用骁龙4 Gen 6",
+          "tag": "手机芯片",
+          "url": "https://www.ithome.com/1/048/814.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美AI芯片对华限制法案将绕过总统生效",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "爱尔兰犯罪集团被指贿赂英伟达员工获取AI芯片",
+          "tag": "供应链安全",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "美国防部将长鑫存储移出中国军事企业清单",
+          "tag": "存储芯片",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "三星首款头戴耳机Galaxy Studio外观曝光",
+          "tag": "消费电子",
+          "url": "https://www.ithome.com/1/048/785.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "华为专利提出无EUV实现1.4nm级互连",
+          "tag": "先进制程",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "OpenAI被曝明年拟对外销售自研芯片",
+          "tag": "自研芯片",
+          "url": "https://www.ithome.com/1/048/782.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔Nova Lake BFC英国预售价曝光",
+          "tag": "CPU定价",
+          "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "英伟达研发2万亿参数Nemotron旗舰模型",
+          "tag": "大模型",
+          "url": "https://www.ithome.com/1/048/780.htm",
+          "source": "IT之家"
+        }
+      ],
+      "memory": [
+        {
+          "title": "AirPods Pro 3固件Bug致iPhone存储占用飙升",
+          "tag": "存储管理",
+          "url": "https://www.ithome.com/1/048/830.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "vivo Pad FE曝光：展锐T7300配4GB内存",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/048/816.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "三星XCover 8改用骁龙芯片并承诺8年更新",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/048/814.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美国防部将长鑫存储移出中国军事企业清单",
+          "tag": "政策监管",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "希捷在舆论压力下更换赛博朋克限量SSD",
+          "tag": "存储售后",
+          "url": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "TCOMAS进军内存模组散热，CES 2027推四方案",
+          "tag": "散热材料",
+          "url": "https://www.ithome.com/1/048/784.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "TCL 115英寸SQD-Mini LED电视上市售69999元",
+          "tag": "终端存储",
+          "url": "https://www.ithome.com/1/048/779.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达AI芯片EUV产能过半用于HBM内存",
+          "tag": "产能格局",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "SK海力士明年拟推3D堆叠DRAM样品sHBM",
+          "tag": "先进封装",
+          "url": "https://www.ithome.com/1/048/777.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SK海力士抢先量产HBM4E，早于三星目标",
+          "tag": "HBM量产",
+          "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "OpenAI扩张挤压，AI创业者2027年五条生存法则",
+          "tag": "创业竞争",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "谷歌为Gemini数学能力设限，触碰三条红线直接拒答",
+          "tag": "平台治理",
+          "url": "https://www.qbitai.com/2026/12/519945.html",
+          "source": "量子位"
+        },
+        {
+          "title": "20%任务吃掉80%Token，腾讯云发布Token治理指南",
+          "tag": "成本治理",
+          "url": "https://www.qbitai.com/2026/12/519889.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI六天连发八篇论文，宣称完整证明BSD猜想",
+          "tag": "科研突破",
+          "url": "https://www.qbitai.com/2026/12/519877.html",
+          "source": "量子位"
+        },
+        {
+          "title": "Claude科研猜想曝出肾病新靶点，中国药企加速布局",
+          "tag": "AI制药",
+          "url": "https://www.qbitai.com/2026/12/519838.html",
+          "source": "量子位"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "华硕预告新一代灵耀双屏笔记本及AI生态",
+          "tag": "AI PC",
+          "url": "https://www.ithome.com/1/048/828.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英特尔Xe4 Druid或放弃消费级游戏显卡",
+          "tag": "GPU",
+          "url": "https://www.ithome.com/1/048/826.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "民间移植PC版《羊蹄山之魂》支持DLSS与光追",
+          "tag": "游戏硬件",
+          "url": "https://www.ithome.com/1/048/824.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "民间移植PC版《密特罗德究极4》支持FSR4",
+          "tag": "游戏硬件",
+          "url": "https://www.ithome.com/1/048/817.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "vivo Pad FE曝光：紫光展锐T7300配4GB内存",
+          "tag": "平板芯片",
+          "url": "https://www.ithome.com/1/048/816.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "英伟达中东AI芯片供应链疑遭犯罪集团渗透",
+          "tag": "供应链安全",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华擎CES 2027前秀Z990主板与3000W电源",
+          "tag": "主板电源",
+          "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "酷冷至尊MWE Gold 1000 V4电源评测",
+          "tag": "电源评测",
+          "url": "https://www.tomshardware.com/pc-components/power-supplies/cooler-master-mwe-gold-1000-v4-power-supply-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "LG Innotek将展约40款物理AI产品",
+          "tag": "机器人视觉",
+          "url": "https://www.ithome.com/1/048/808.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Anthropic关闭Claude Desktop隐藏设备检测组件",
+          "tag": "平台治理",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Linux 7.5 早期测试：AMD Strix Halo 最高提升 35%",
+          "tag": "软件优化",
+          "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "腾讯混元发布物理世界智能体 Hypa 操控机器人",
+          "tag": "具身智能",
+          "url": "https://www.ithome.com/1/048/787.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "爱奇艺2027电影分账规则激励加倍",
+          "tag": "分账规则",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261445",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "腾讯云Token治理指南：20%任务占80%预算",
+          "tag": "成本治理",
+          "url": "https://www.qbitai.com/2026/12/519889.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
