@@ -17149,6 +17149,258 @@
           "source": "量子位"
         }
       ]
+    },
+    "2026-12-30": {
+      "chip": [
+        {
+          "title": "马斯克否认SpaceXSI获英伟达AI硬件折扣",
+          "tag": "AI算力",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "小米下一代中折叠旗舰将继续搭载自研玄戒芯片",
+          "tag": "自研芯片",
+          "url": "https://www.ithome.com/1/049/436.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "蔚来Banyan 4.0推送，世界模型NWM 3.0上车",
+          "tag": "智驾芯片",
+          "url": "https://www.ithome.com/1/049/428.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "瑞莎推出2499元开源双足机器人开发套件",
+          "tag": "边缘AI",
+          "url": "https://www.ithome.com/1/049/419.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "摩尔线程发布S6000等新品，强调全产业链自主",
+          "tag": "国产GPU",
+          "url": "https://www.ithome.com/1/049/407.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源工具解锁RTX 40系列隐藏SM，4090核心数增至16896",
+          "tag": "GPU算力",
+          "url": "https://www.ithome.com/1/049/406.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "iQOO 16官宣全局2K加全局165Hz显示",
+          "tag": "显示芯片",
+          "url": "https://www.ithome.com/1/049/403.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "免费工具无需刷VBIOS解锁RTX 40系列CUDA核心",
+          "tag": "GPU算力",
+          "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "韩国半导体供应商赴美建厂成本翻倍、需求不及预期",
+          "tag": "半导体供应链",
+          "url": "https://www.ithome.com/1/049/401.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "日本研究者立式堆叠48颗DRAM裸片，瞄准GPU直连内存",
+          "tag": "先进封装",
+          "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Megaspeed在新加坡被控走私1.62亿美元AI服务器",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "特朗普警告芯片出口新限制或刺激中国攻台",
+          "tag": "地缘政治",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "摩尔线程S180显卡配96GB显存对标RTX5080",
+          "tag": "GPU",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "韩国PC硬件涨价引发工厂GPU内存SSD盗窃潮",
+          "tag": "供需",
+          "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "铠侠Exceria G3 4TB评测：PCIe5.0配QLC",
+          "tag": "SSD",
+          "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "Silicon Power 4TB PCIe4.0 SSD跌破0.12美元每GB",
+          "tag": "SSD",
+          "url": "https://www.tomshardware.com/pc-components/silicon-powers-4tb-pcie-4-0-ssd-is-now-less-than-usd0-12-cents-per-gb-at-almost-usd100-off-its-one-of-the-best-deals-available-for-a-4tb-pcie-4-0-m-2-ssd",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "GEEKOM预告LPCAMM2笔电支持9600MT/s内存",
+          "tag": "内存模组",
+          "url": "https://www.ithome.com/1/049/421.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中国拟禁止比特币矿机生产销售与存储",
+          "tag": "政策",
+          "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "开源工具解锁RTX40系列隐藏SM核心",
+          "tag": "开源",
+          "url": "https://www.ithome.com/1/049/406.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开发者称完成GTA6代码C语言重编译",
+          "tag": "游戏移植",
+          "url": "https://www.ithome.com/1/049/405.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "韩国半导体供应商美国建厂成本翻倍",
+          "tag": "产能",
+          "url": "https://www.ithome.com/1/049/401.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长江存储致态冠名光谷国际网球中心",
+          "tag": "品牌",
+          "url": "https://www.ithome.com/1/049/398.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "WinDroid开源项目让安卓机原生跑Win10 Mobile",
+          "tag": "开源",
+          "url": "https://www.ithome.com/1/049/396.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "日本团队48层DRAM堆叠，瞄准GPU直连336GB内存",
+          "tag": "先进封装",
+          "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "llm": [
+        {
+          "title": "OpenAI新功能支持iPhone直接开发App",
+          "tag": "AI编程",
+          "url": "https://www.qbitai.com/2026/12/520014.html",
+          "source": "量子位"
+        },
+        {
+          "title": "DeepSeek作者谈华为卡与Agent开发体验",
+          "tag": "国产算力",
+          "url": "https://www.qbitai.com/2026/12/519988.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "开源蜜罐迷宫Trapman对抗AI攻击Agent",
+          "tag": "安全攻防",
+          "url": "https://github.com/colombo-77/trapman",
+          "source": "Hacker News"
+        },
+        {
+          "title": "DeepSeek作者谈华为卡与Agent时代算力",
+          "tag": "算力供给",
+          "url": "https://www.qbitai.com/2026/12/519988.html",
+          "source": "量子位"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "马斯克否认SpaceXSI获英伟达AI芯片折扣",
+          "tag": "算力采购",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "摩尔线程S180显卡对标RTX5080配96GB显存",
+          "tag": "国产GPU",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "韩国PC硬件涨价引发工厂GPU内存盗窃潮",
+          "tag": "供应链安全",
+          "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "LG推3.46磅17英寸RTX5060轻薄本",
+          "tag": "AI终端",
+          "url": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "元点机器人5000台人形机器人量产交付",
+          "tag": "人形机器人",
+          "url": "https://www.ithome.com/1/049/430.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "蔚来Banyan 4.0推送世界模型NWM3.0上车",
+          "tag": "智能驾驶",
+          "url": "https://www.ithome.com/1/049/428.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "玩家利用超级马里奥兄弟漏洞运行神经网络",
+          "tag": "边缘AI",
+          "url": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "2027年手机国补停发深圳接力补贴500元",
+          "tag": "扶持",
+          "url": "https://www.ithome.com/1/049/426.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "多人派对游戏果冻碰碰乐下架前免费领",
+          "tag": "游戏平台",
+          "url": "https://www.ithome.com/1/049/420.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "瑞莎2499元开源双足机器人开发套件预售",
+          "tag": "开源硬件",
+          "url": "https://www.ithome.com/1/049/419.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "谷歌Gemini测试端侧离线对话，支持下载Gemma 4",
+          "tag": "端侧推理",
+          "url": "https://www.ithome.com/1/049/410.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Valve公布Steam 2027上半年活动日程，6月新品节回归",
+          "tag": "平台运营",
+          "url": "https://www.ithome.com/1/049/408.htm",
+          "source": "IT之家"
+        }
+      ]
     }
   }
 }
