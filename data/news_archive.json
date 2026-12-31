@@ -17401,6 +17401,350 @@
           "source": "IT之家"
         }
       ]
+    },
+    "2027-01-01": {
+      "chip": [
+        {
+          "title": "High-NA EUV实现曲线互连，1nm级频率提升2.5%",
+          "tag": "先进制程",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "超微CEO被指知情AI GPU走私贿赂案",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "昇腾Atlas 650E单卡解码突破5000 tokens/s",
+          "tag": "AI推理",
+          "url": "https://www.ithome.com/1/050/668.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "GTX 1650开核至2304核，追平RTX 2070",
+          "tag": "GPU开核",
+          "url": "https://www.ithome.com/1/050/665.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SemiAnalysis：通用DRAM毛利率约92%",
+          "tag": "存储芯片",
+          "url": "https://www.ithome.com/1/050/663.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "Nouveau开源驱动性能达英伟达闭源六成",
+          "tag": "开源驱动",
+          "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "GTX 1650经USB工具解锁至RTX 2070核心数",
+          "tag": "GPU开核",
+          "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "走私团伙为运英伟达AI芯片入华火烧数据中心",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "微星推18英寸游戏本，搭载14代酷睿与RTX 5070",
+          "tag": "PC终端",
+          "url": "https://www.ithome.com/1/050/593.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长江存储科创板IPO因财报更新中止审核",
+          "tag": "IPO审核",
+          "url": "https://www.ithome.com/1/050/587.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "中国芯片走私商借正规数据中心业务售4亿美元禁运英伟达芯片",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "芯原微演示DRAM堆叠逻辑芯片，带宽达32TB/s对标16层HBM4",
+          "tag": "先进封装",
+          "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+          "source": "Tom's Hardware"
+        }
+      ],
+      "memory": [
+        {
+          "title": "Lexar NQ780 2TB SSD评测：QLC无缓方案性能平平",
+          "tag": "消费存储",
+          "url": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华为Atlas 650E推理提速，单卡解码超5000 tokens/s",
+          "tag": "AI算力",
+          "url": "https://www.ithome.com/1/050/668.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SemiAnalysis：通用DRAM毛利率约92%，降价仍超80%",
+          "tag": "存储价格",
+          "url": "https://www.ithome.com/1/050/663.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光售后拖延57天，2TB SATA最终换4TB PCIe 5.0旗舰盘",
+          "tag": "售后维权",
+          "url": "https://www.ithome.com/1/050/654.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "高端光模块出口飙涨超100倍，存储部件出口增1.3倍",
+          "tag": "出口贸易",
+          "url": "https://www.ithome.com/1/050/652.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开发者工具Q-HEN让PS Portal刷入Android 15",
+          "tag": "开源工具",
+          "url": "https://www.ithome.com/1/050/621.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "美光以4TB PCIe 5.0盘替换8年前2TB SATA盘",
+          "tag": "售后维权",
+          "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "谷歌Gemini 3.8/3.6 Flash API明起涨价100%",
+          "tag": "AI定价",
+          "url": "https://www.ithome.com/1/050/618.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "时创意推C11000 M.2 SSD，无缓方案11GB/s读取",
+          "tag": "消费存储",
+          "url": "https://www.ithome.com/1/050/597.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "微星推18英寸游戏本Katana 18 HX A14W",
+          "tag": "终端硬件",
+          "url": "https://www.ithome.com/1/050/593.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "无人机唯一识别码国标实施，强制非易失存储",
+          "tag": "存储安全",
+          "url": "https://www.ithome.com/1/050/589.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "长江存储科创板IPO因财报更新中止审核",
+          "tag": "IPO审核",
+          "url": "https://www.ithome.com/1/050/587.htm",
+          "source": "IT之家"
+        }
+      ],
+      "llm": [
+        {
+          "title": "AI项目墓地：Siri延期与OpenAI超级应用受挫",
+          "tag": "行业复盘",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "具身模型实现200+任务零样本泛化，效率提升89倍",
+          "tag": "具身智能",
+          "url": "https://www.qbitai.com/2026/12/520277.html",
+          "source": "量子位"
+        },
+        {
+          "title": "谷歌文档Gemini弹窗引发用户反感，官方给出关闭方法",
+          "tag": "产品体验",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "阿里发布Qwen-Audio-4，语音合成登顶全球第一",
+          "tag": "语音模型",
+          "url": "https://www.qbitai.com/2026/12/520085.html",
+          "source": "量子位"
+        }
+      ],
+      "agent": [
+        {
+          "title": "开源Agent编排器清单收录多框架对比",
+          "tag": "开源",
+          "url": "https://github.com/andyrewlee/awesome-agent-orchestrators",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Agent技能用E-Prime区分观察与假设",
+          "tag": "Agent技能",
+          "url": "https://github.com/eliyastein/eprime.md",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "提问Agent：你是什么样的老板",
+          "tag": "Agent交互",
+          "url": "https://markbase.so/boss",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "AI-OFFICE要求编码Agent以退出码交差",
+          "tag": "工程实践",
+          "url": "https://github.com/SOCRAMbt/AI-OFFICE",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Maiar用思维导图画布组织多Agent协作",
+          "tag": "多Agent",
+          "url": "https://github.com/freetonik/maiar",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "开发者复盘Agent集群框架关停与转型",
+          "tag": "创业复盘",
+          "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Clay Engine推出面向编码Agent的游戏引擎",
+          "tag": "开发工具",
+          "url": "https://clayengine.com/",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "单文件建站工具让Agent用Blood或C++写网站",
+          "tag": "开发工具",
+          "url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Curlix以侧车或Agent实现私有数据脱敏授权访问",
+          "tag": "数据安全",
+          "url": "https://github.com/curlix-io/curlix",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "人指挥Agent集群称发现奥斯汀市大量欺诈",
+          "tag": "公共数据",
+          "url": "https://twitter.com/atxdatadigger/status/2131392602280694217",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "Rust 单文件编码 Agent Ry 开源亮相",
+          "tag": "开源",
+          "url": "https://github.com/kodareef5/ry",
+          "source": "Hacker News Agent"
+        },
+        {
+          "title": "AI Agent 安全沙箱能否兼顾便利与防护",
+          "tag": "平台治理",
+          "url": "https://medium.com/humanai/ai-agents-sandbox-as-code-1c202ca5fd1c?sk=69772c74d5be9fb1c19301c617f7ecf9",
+          "source": "Hacker News Agent"
+        }
+      ],
+      "hardware": [
+        {
+          "title": "超微CEO被指知情AI GPU走私行贿",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "雷克沙NQ780 2TB固态硬盘评测：性能尚可价格偏高",
+          "tag": "存储",
+          "url": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "华为昇腾Atlas 650E单卡解码破5000 tokens/s",
+          "tag": "推理芯片",
+          "url": "https://www.ithome.com/1/050/668.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "GTX 1650开核解锁RT与Tensor核心追平RTX 2070",
+          "tag": "GPU",
+          "url": "https://www.ithome.com/1/050/665.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "SemiAnalysis：通用DRAM毛利率约92%",
+          "tag": "存储",
+          "url": "https://www.ithome.com/1/050/663.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "开源Nouveau驱动性能达英伟达闭源驱动60%",
+          "tag": "开源",
+          "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "高端光模块出口飙涨超100倍成外贸新动能",
+          "tag": "光模块",
+          "url": "https://www.ithome.com/1/050/652.htm",
+          "source": "IT之家"
+        },
+        {
+          "title": "GTX 1650经USB工具解锁至RTX 2070核心数",
+          "tag": "GPU",
+          "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "The Verge回顾2026年科技艺术与数据中心反弹",
+          "tag": "行业观察",
+          "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+          "source": "The Verge"
+        },
+        {
+          "title": "走私团伙纵火烧数据中心以转移英伟达AI芯片入华",
+          "tag": "出口管制",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "主播用40KB红白机卡带完整演出哈姆雷特",
+          "tag": "复古硬件",
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
+          "source": "Tom's Hardware"
+        },
+        {
+          "title": "微星推18英寸大屏游戏本Katana 18 HX",
+          "tag": "游戏本",
+          "url": "https://www.ithome.com/1/050/593.htm",
+          "source": "IT之家"
+        }
+      ],
+      "drama": [
+        {
+          "title": "广电总局召开微短剧繁荣发展推进会",
+          "tag": "政策监管",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261507",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "红果短剧年末复盘：精品化走到哪一步",
+          "tag": "平台战略",
+          "url": "https://vv.lmtw.com/mzw/content/detail/id/261511",
+          "source": "流媒体网·微短剧"
+        },
+        {
+          "title": "B站AI测评趋势：00后创作者占比超五成",
+          "tag": "创作者生态",
+          "url": "https://www.qbitai.com/2026/12/520088.html",
+          "source": "量子位"
+        }
+      ]
     }
   }
 }
